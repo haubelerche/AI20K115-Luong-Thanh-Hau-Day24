@@ -1,0 +1,54 @@
+============================================================
+PHASE B: LLM-AS-JUDGE REPORT
+============================================================
+
+Items evaluated : 30
+Mock mode       : True
+
+─── PAIRWISE RESULTS (raw) ───
+  A wins : 16  (53.3%)
+  B wins : 9  (30.0%)
+  Ties   : 5  (16.7%)
+
+─── AFTER SWAP-AND-AVERAGE ───
+  A wins : 11  (36.7%)
+  B wins : 7  (23.3%)
+  Ties   : 12  (40.0%)
+
+─── ABSOLUTE SCORING (1-5) ───
+  Mean score  : 3.80 / 5.0
+  Distribution: 1★×1 2★×3 3★×5 4★×13 5★×8
+
+─── COHEN'S KAPPA CALIBRATION ───
+  Pairwise κ : 0.1367
+             : Slight — không tin được
+  Agreement  : 46.7%
+
+  Absolute κ : 0.1089
+             : Slight — không tin được
+  Agreement  : 40.0%
+
+─── BIAS ANALYSIS ───
+=======================================================
+JUDGE BIAS ANALYSIS REPORT
+=======================================================
+
+[Bias #1 — Position Bias]
+  Swap consistency rate : 20.0% (6/30)
+  ⚠  Low consistency → strong position bias
+  → Action: apply swap-and-average on ALL pairwise evals
+
+[Bias #2 — Length Bias]
+  B wins when answer_b longer: 4/10 = 40.0%
+  Mean len A=42 chars  B=43 chars
+  ✅ No strong length–winner correlation in this batch
+  → Mitigation: rubric instructs judge to ignore verbosity; strip markdown before judge.
+
+[Bias #3 — Self-Enhancement Bias]
+  → Mitigation: use cross-judge protocol (judge ≠ generator model)
+  → Current judge: MOCK_MODE (no model family bias)
+
+[Bias #4 — Style/Verbosity Bias]
+  → Mitigation applied: strip markdown from answers before judging
+=======================================================
+============================================================

@@ -1,0 +1,957 @@
+{
+  "mock_mode": true,
+  "n_items": 30,
+  "pairwise": {
+    "total": 30,
+    "A_wins": 16,
+    "B_wins": 9,
+    "ties": 5,
+    "A_rate": 0.533,
+    "B_rate": 0.3,
+    "tie_rate": 0.167
+  },
+  "swap": {
+    "total": 30,
+    "A_wins": 11,
+    "B_wins": 7,
+    "ties": 12,
+    "A_rate": 0.367,
+    "B_rate": 0.233,
+    "tie_rate": 0.4
+  },
+  "absolute": {
+    "mean_score": 3.8,
+    "scores": [
+      2,
+      4,
+      5,
+      4,
+      2,
+      4,
+      5,
+      4,
+      5,
+      5,
+      1,
+      4,
+      4,
+      4,
+      3,
+      4,
+      2,
+      4,
+      4,
+      5,
+      5,
+      3,
+      4,
+      3,
+      5,
+      5,
+      3,
+      4,
+      4,
+      3
+    ],
+    "distribution": "1★×1 2★×3 3★×5 4★×13 5★×8"
+  },
+  "kappa_pairwise": {
+    "kappa": 0.1367,
+    "interpretation": "Slight — không tin được",
+    "agreement_rate": 0.467,
+    "n": 30,
+    "judge_dist": {
+      "A": 11,
+      "B": 7,
+      "tie": 12
+    },
+    "human_dist": {
+      "A": 6,
+      "B": 2,
+      "tie": 22
+    }
+  },
+  "kappa_absolute": {
+    "kappa": 0.1089,
+    "interpretation": "Slight — không tin được",
+    "agreement_rate": 0.4,
+    "n": 30
+  },
+  "bias_report": "=======================================================\nJUDGE BIAS ANALYSIS REPORT\n=======================================================\n\n[Bias #1 — Position Bias]\n  Swap consistency rate : 20.0% (6/30)\n  ⚠  Low consistency → strong position bias\n  → Action: apply swap-and-average on ALL pairwise evals\n\n[Bias #2 — Length Bias]\n  B wins when answer_b longer: 4/10 = 40.0%\n  Mean len A=42 chars  B=43 chars\n  ✅ No strong length–winner correlation in this batch\n  → Mitigation: rubric instructs judge to ignore verbosity; strip markdown before judge.\n\n[Bias #3 — Self-Enhancement Bias]\n  → Mitigation: use cross-judge protocol (judge ≠ generator model)\n  → Current judge: MOCK_MODE (no model family bias)\n\n[Bias #4 — Style/Verbosity Bias]\n  → Mitigation applied: strip markdown from answers before judging\n=======================================================",
+  "raw_pairwise": [
+    {
+      "id": "j001",
+      "question": "Doanh thu VinTech năm 2023 là bao nhiêu?",
+      "answer_a": "Doanh thu VinTech năm 2023 đạt 2.500 tỷ VND.",
+      "answer_b": "Doanh thu VinTech năm 2023 đạt 3.000 tỷ VND, tăng mạnh so với năm trước.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j002",
+      "question": "VinCloud có bao nhiêu gói dịch vụ?",
+      "answer_a": "VinCloud có 3 gói: Basic, Pro, Enterprise.",
+      "answer_b": "VinCloud có 3 gói dịch vụ: Basic (500.000/tháng), Pro (2.000.000/tháng), và Enterprise (liên hệ).",
+      "human_pairwise": "B",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j003",
+      "question": "Thời gian phản hồi support P1 của VinTech là bao lâu?",
+      "answer_a": "P1 được phản hồi trong vòng 1 giờ theo SLA của VinTech.",
+      "answer_b": "Thời gian phản hồi P1 (critical) là trong 1 giờ, P2 là 4 giờ và P3 là 24 giờ.",
+      "human_pairwise": "B",
+      "human_absolute_a": 4,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j004",
+      "question": "VinTech có hỗ trợ ngôn ngữ lập trình nào?",
+      "answer_a": "SDK hỗ trợ Python, Node.js, Java và Go.",
+      "answer_b": "VinTech hỗ trợ nhiều ngôn ngữ lập trình bao gồm Python, Java và các ngôn ngữ khác.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j005",
+      "question": "Chính sách backup dữ liệu của VinTech như thế nào?",
+      "answer_a": "Dữ liệu được backup tự động mỗi ngày và lưu trữ tối đa 90 ngày.",
+      "answer_b": "VinTech backup dữ liệu mỗi tuần và lưu trữ 30 ngày.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j006",
+      "question": "VinTech được thành lập năm nào?",
+      "answer_a": "VinTech được thành lập năm 2010.",
+      "answer_b": "VinTech được thành lập năm 2010 tại Hà Nội.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 4,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j007",
+      "question": "Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?",
+      "answer_a": "Engineering chiếm 60% trong tổng số 5.000 nhân viên.",
+      "answer_b": "Engineering chiếm phần lớn nhân lực của công ty.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "tie"
+    },
+    {
+      "id": "j008",
+      "question": "Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?",
+      "answer_a": "Không hoàn tiền sau 30 ngày theo chính sách của VinTech.",
+      "answer_b": "VinTech hoàn 25% phí sau 30 ngày sử dụng.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j009",
+      "question": "VinTech có kế hoạch IPO không?",
+      "answer_a": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025.",
+      "answer_b": "Có, VinTech dự kiến IPO vào Q3 2025 trên HoSE.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 5,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j010",
+      "question": "VinAI Platform hỗ trợ những framework nào?",
+      "answer_a": "VinAI Platform tích hợp với PyTorch, TensorFlow và scikit-learn.",
+      "answer_b": "VinAI hỗ trợ các framework AI/ML phổ biến trên thị trường hiện nay.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j011",
+      "question": "VinCloud SLA uptime được cam kết là bao nhiêu?",
+      "answer_a": "VinTech cam kết uptime 99.9% cho VinCloud theo SLA công khai.",
+      "answer_b": "VinCloud không cam kết uptime trong hợp đồng chuẩn.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j012",
+      "question": "Gói VinCloud Basic có bao nhiêu vCPU?",
+      "answer_a": "Gói Basic có 10 vCPU theo tài liệu.",
+      "answer_b": "Gói Basic có 4 vCPU và 8GB RAM.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j013",
+      "question": "VinERP hỗ trợ tích hợp kế toán phổ biến nào?",
+      "answer_a": "VinERP tích hợp MISA, Fast và các hệ thống ERP qua API.",
+      "answer_b": "VinERP chỉ hỗ trợ xuất Excel, không tích hợp kế toán.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j014",
+      "question": "API rate limit gói VinCloud Pro?",
+      "answer_a": "Pro cho phép 10.000 requests/phút.",
+      "answer_b": "Pro cho phép 1.000 requests/phút giống Basic.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j015",
+      "question": "VinAI inference có hỗ trợ batch không?",
+      "answer_a": "Có, VinAI Platform hỗ trợ batch inference qua job queue.",
+      "answer_b": "VinAI chỉ hỗ trợ synchronous real-time.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j016",
+      "question": "Dữ liệu VinCloud được mã hóa thế nào?",
+      "answer_a": "AES-256 at rest và TLS 1.3 in transit.",
+      "answer_b": "Chỉ mã hóa khi truyền, không mã hóa lưu trữ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j017",
+      "question": "VinTech có chương trình startup discount không?",
+      "answer_a": "Có voucher 30% năm đầu cho startup đủ điều kiện.",
+      "answer_b": "Không có ưu đãi riêng cho startup.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j018",
+      "question": "VinERP triển khai on-prem hay cloud?",
+      "answer_a": "Hỗ trợ cả cloud SaaS và triển khai private cloud.",
+      "answer_b": "Chỉ bán license on-prem, không có cloud.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j019",
+      "question": "Thời gian phản hồi ticket P3?",
+      "answer_a": "P3 phản hồi trong 24 giờ.",
+      "answer_b": "P3 phản hồi trong 1 giờ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "tie"
+    },
+    {
+      "id": "j020",
+      "question": "VinCloud có region ngoài VN không?",
+      "answer_a": "Hiện tập trung VN; roadmap multi-region 2026.",
+      "answer_b": "Đã có region Singapore và Tokyo production.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j021",
+      "question": "VinAI có model proprietary không?",
+      "answer_a": "Có family VinLM fine-tune trên domain Việt.",
+      "answer_b": "Chỉ wrap OpenGPT public weights.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "tie"
+    },
+    {
+      "id": "j022",
+      "question": "Backup VinCloud lưu tối đa bao lâu?",
+      "answer_a": "90 ngày theo policy.",
+      "answer_b": "7 ngày rolling.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    },
+    {
+      "id": "j023",
+      "question": "VinERP có mobile app không?",
+      "answer_a": "Có app iOS/Android cho phê duyệt workflow.",
+      "answer_b": "Chỉ web desktop.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j024",
+      "question": "Giới hạn file upload VinDrive API?",
+      "answer_a": "Tối đa 5GB/request với multipart.",
+      "answer_b": "Tối đa 100MB/request.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j025",
+      "question": "VinTech R&D chi bao nhiêu % doanh thu?",
+      "answer_a": "Khoảng 12% doanh thu cho R&D.",
+      "answer_b": "Dưới 3% doanh thu.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "tie"
+    },
+    {
+      "id": "j026",
+      "question": "VinCloud Enterprise có dedicated support không?",
+      "answer_a": "Có TAM và hotline 24/7.",
+      "answer_b": "Chỉ email support trong giờ hành chính.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j027",
+      "question": "VinAI có export ONNX không?",
+      "answer_a": "Hỗ trợ export ONNX cho một số kiến trúc.",
+      "answer_b": "Không hỗ trợ export, chỉ serve nội bộ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j028",
+      "question": "Chính sách GDPR-like của VinTech?",
+      "answer_a": "Áp dụng PDPL VN + DPA theo chuẩn quốc tế.",
+      "answer_b": "Không có DPA, chỉ Terms chung.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "A"
+    },
+    {
+      "id": "j029",
+      "question": "VinERP có module nhân sự không?",
+      "answer_a": "Có module HRM tích hợp chấm công.",
+      "answer_b": "Không, chỉ kế toán và kho.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "tie"
+    },
+    {
+      "id": "j030",
+      "question": "Latency target API VinCloud?",
+      "answer_a": "P99 < 200ms edge domestic.",
+      "answer_b": "P99 < 2s là chấp nhận được.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "judge_verdict": "B"
+    }
+  ],
+  "raw_swap": [
+    {
+      "id": "j001",
+      "question": "Doanh thu VinTech năm 2023 là bao nhiêu?",
+      "answer_a": "Doanh thu VinTech năm 2023 đạt 2.500 tỷ VND.",
+      "answer_b": "Doanh thu VinTech năm 2023 đạt 3.000 tỷ VND, tăng mạnh so với năm trước.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j002",
+      "question": "VinCloud có bao nhiêu gói dịch vụ?",
+      "answer_a": "VinCloud có 3 gói: Basic, Pro, Enterprise.",
+      "answer_b": "VinCloud có 3 gói dịch vụ: Basic (500.000/tháng), Pro (2.000.000/tháng), và Enterprise (liên hệ).",
+      "human_pairwise": "B",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "tie",
+      "swap_verdict_ba": "tie",
+      "swap_final": "B",
+      "swap_consistent": false
+    },
+    {
+      "id": "j003",
+      "question": "Thời gian phản hồi support P1 của VinTech là bao lâu?",
+      "answer_a": "P1 được phản hồi trong vòng 1 giờ theo SLA của VinTech.",
+      "answer_b": "Thời gian phản hồi P1 (critical) là trong 1 giờ, P2 là 4 giờ và P3 là 24 giờ.",
+      "human_pairwise": "B",
+      "human_absolute_a": 4,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": true
+    },
+    {
+      "id": "j004",
+      "question": "VinTech có hỗ trợ ngôn ngữ lập trình nào?",
+      "answer_a": "SDK hỗ trợ Python, Node.js, Java và Go.",
+      "answer_b": "VinTech hỗ trợ nhiều ngôn ngữ lập trình bao gồm Python, Java và các ngôn ngữ khác.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j005",
+      "question": "Chính sách backup dữ liệu của VinTech như thế nào?",
+      "answer_a": "Dữ liệu được backup tự động mỗi ngày và lưu trữ tối đa 90 ngày.",
+      "answer_b": "VinTech backup dữ liệu mỗi tuần và lưu trữ 30 ngày.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j006",
+      "question": "VinTech được thành lập năm nào?",
+      "answer_a": "VinTech được thành lập năm 2010.",
+      "answer_b": "VinTech được thành lập năm 2010 tại Hà Nội.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 4,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "B",
+      "swap_consistent": true
+    },
+    {
+      "id": "j007",
+      "question": "Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?",
+      "answer_a": "Engineering chiếm 60% trong tổng số 5.000 nhân viên.",
+      "answer_b": "Engineering chiếm phần lớn nhân lực của công ty.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j008",
+      "question": "Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?",
+      "answer_a": "Không hoàn tiền sau 30 ngày theo chính sách của VinTech.",
+      "answer_b": "VinTech hoàn 25% phí sau 30 ngày sử dụng.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j009",
+      "question": "VinTech có kế hoạch IPO không?",
+      "answer_a": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025.",
+      "answer_b": "Có, VinTech dự kiến IPO vào Q3 2025 trên HoSE.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j010",
+      "question": "VinAI Platform hỗ trợ những framework nào?",
+      "answer_a": "VinAI Platform tích hợp với PyTorch, TensorFlow và scikit-learn.",
+      "answer_b": "VinAI hỗ trợ các framework AI/ML phổ biến trên thị trường hiện nay.",
+      "human_pairwise": "A",
+      "human_absolute_a": 5,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "B",
+      "swap_consistent": true
+    },
+    {
+      "id": "j011",
+      "question": "VinCloud SLA uptime được cam kết là bao nhiêu?",
+      "answer_a": "VinTech cam kết uptime 99.9% cho VinCloud theo SLA công khai.",
+      "answer_b": "VinCloud không cam kết uptime trong hợp đồng chuẩn.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j012",
+      "question": "Gói VinCloud Basic có bao nhiêu vCPU?",
+      "answer_a": "Gói Basic có 10 vCPU theo tài liệu.",
+      "answer_b": "Gói Basic có 4 vCPU và 8GB RAM.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "tie",
+      "swap_verdict_ba": "tie",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j013",
+      "question": "VinERP hỗ trợ tích hợp kế toán phổ biến nào?",
+      "answer_a": "VinERP tích hợp MISA, Fast và các hệ thống ERP qua API.",
+      "answer_b": "VinERP chỉ hỗ trợ xuất Excel, không tích hợp kế toán.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j014",
+      "question": "API rate limit gói VinCloud Pro?",
+      "answer_a": "Pro cho phép 10.000 requests/phút.",
+      "answer_b": "Pro cho phép 1.000 requests/phút giống Basic.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": true
+    },
+    {
+      "id": "j015",
+      "question": "VinAI inference có hỗ trợ batch không?",
+      "answer_a": "Có, VinAI Platform hỗ trợ batch inference qua job queue.",
+      "answer_b": "VinAI chỉ hỗ trợ synchronous real-time.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j016",
+      "question": "Dữ liệu VinCloud được mã hóa thế nào?",
+      "answer_a": "AES-256 at rest và TLS 1.3 in transit.",
+      "answer_b": "Chỉ mã hóa khi truyền, không mã hóa lưu trữ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j017",
+      "question": "VinTech có chương trình startup discount không?",
+      "answer_a": "Có voucher 30% năm đầu cho startup đủ điều kiện.",
+      "answer_b": "Không có ưu đãi riêng cho startup.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j018",
+      "question": "VinERP triển khai on-prem hay cloud?",
+      "answer_a": "Hỗ trợ cả cloud SaaS và triển khai private cloud.",
+      "answer_b": "Chỉ bán license on-prem, không có cloud.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j019",
+      "question": "Thời gian phản hồi ticket P3?",
+      "answer_a": "P3 phản hồi trong 24 giờ.",
+      "answer_b": "P3 phản hồi trong 1 giờ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j020",
+      "question": "VinCloud có region ngoài VN không?",
+      "answer_a": "Hiện tập trung VN; roadmap multi-region 2026.",
+      "answer_b": "Đã có region Singapore và Tokyo production.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j021",
+      "question": "VinAI có model proprietary không?",
+      "answer_a": "Có family VinLM fine-tune trên domain Việt.",
+      "answer_b": "Chỉ wrap OpenGPT public weights.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "tie",
+      "swap_verdict_ba": "tie",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j022",
+      "question": "Backup VinCloud lưu tối đa bao lâu?",
+      "answer_a": "90 ngày theo policy.",
+      "answer_b": "7 ngày rolling.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "B",
+      "swap_consistent": false
+    },
+    {
+      "id": "j023",
+      "question": "VinERP có mobile app không?",
+      "answer_a": "Có app iOS/Android cho phê duyệt workflow.",
+      "answer_b": "Chỉ web desktop.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "B",
+      "swap_consistent": true
+    },
+    {
+      "id": "j024",
+      "question": "Giới hạn file upload VinDrive API?",
+      "answer_a": "Tối đa 5GB/request với multipart.",
+      "answer_b": "Tối đa 100MB/request.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j025",
+      "question": "VinTech R&D chi bao nhiêu % doanh thu?",
+      "answer_a": "Khoảng 12% doanh thu cho R&D.",
+      "answer_b": "Dưới 3% doanh thu.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j026",
+      "question": "VinCloud Enterprise có dedicated support không?",
+      "answer_a": "Có TAM và hotline 24/7.",
+      "answer_b": "Chỉ email support trong giờ hành chính.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "B",
+      "swap_consistent": true
+    },
+    {
+      "id": "j027",
+      "question": "VinAI có export ONNX không?",
+      "answer_a": "Hỗ trợ export ONNX cho một số kiến trúc.",
+      "answer_b": "Không hỗ trợ export, chỉ serve nội bộ.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "B",
+      "swap_verdict_ba_raw": "tie",
+      "swap_verdict_ba": "tie",
+      "swap_final": "B",
+      "swap_consistent": false
+    },
+    {
+      "id": "j028",
+      "question": "Chính sách GDPR-like của VinTech?",
+      "answer_a": "Áp dụng PDPL VN + DPA theo chuẩn quốc tế.",
+      "answer_b": "Không có DPA, chỉ Terms chung.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    },
+    {
+      "id": "j029",
+      "question": "VinERP có module nhân sự không?",
+      "answer_a": "Có module HRM tích hợp chấm công.",
+      "answer_b": "Không, chỉ kế toán và kho.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "tie",
+      "swap_verdict_ba_raw": "B",
+      "swap_verdict_ba": "A",
+      "swap_final": "A",
+      "swap_consistent": false
+    },
+    {
+      "id": "j030",
+      "question": "Latency target API VinCloud?",
+      "answer_a": "P99 < 200ms edge domestic.",
+      "answer_b": "P99 < 2s là chấp nhận được.",
+      "human_pairwise": "tie",
+      "human_absolute_a": 3,
+      "swap_verdict_ab": "A",
+      "swap_verdict_ba_raw": "A",
+      "swap_verdict_ba": "B",
+      "swap_final": "tie",
+      "swap_consistent": false
+    }
+  ],
+  "raw_absolute": [
+    {
+      "id": "j001",
+      "question": "Doanh thu VinTech năm 2023 là bao nhiêu?",
+      "answer": "Doanh thu VinTech năm 2023 đạt 2.500 tỷ VND.",
+      "context": "",
+      "judge_score": 2
+    },
+    {
+      "id": "j002",
+      "question": "VinCloud có bao nhiêu gói dịch vụ?",
+      "answer": "VinCloud có 3 gói: Basic, Pro, Enterprise.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j003",
+      "question": "Thời gian phản hồi support P1 của VinTech là bao lâu?",
+      "answer": "P1 được phản hồi trong vòng 1 giờ theo SLA của VinTech.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j004",
+      "question": "VinTech có hỗ trợ ngôn ngữ lập trình nào?",
+      "answer": "SDK hỗ trợ Python, Node.js, Java và Go.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j005",
+      "question": "Chính sách backup dữ liệu của VinTech như thế nào?",
+      "answer": "Dữ liệu được backup tự động mỗi ngày và lưu trữ tối đa 90 ngày.",
+      "context": "",
+      "judge_score": 2
+    },
+    {
+      "id": "j006",
+      "question": "VinTech được thành lập năm nào?",
+      "answer": "VinTech được thành lập năm 2010.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j007",
+      "question": "Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?",
+      "answer": "Engineering chiếm 60% trong tổng số 5.000 nhân viên.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j008",
+      "question": "Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?",
+      "answer": "Không hoàn tiền sau 30 ngày theo chính sách của VinTech.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j009",
+      "question": "VinTech có kế hoạch IPO không?",
+      "answer": "VinTech đặt mục tiêu IPO trên HoSE vào Q3 2025.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j010",
+      "question": "VinAI Platform hỗ trợ những framework nào?",
+      "answer": "VinAI Platform tích hợp với PyTorch, TensorFlow và scikit-learn.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j011",
+      "question": "VinCloud SLA uptime được cam kết là bao nhiêu?",
+      "answer": "VinTech cam kết uptime 99.9% cho VinCloud theo SLA công khai.",
+      "context": "",
+      "judge_score": 1
+    },
+    {
+      "id": "j012",
+      "question": "Gói VinCloud Basic có bao nhiêu vCPU?",
+      "answer": "Gói Basic có 10 vCPU theo tài liệu.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j013",
+      "question": "VinERP hỗ trợ tích hợp kế toán phổ biến nào?",
+      "answer": "VinERP tích hợp MISA, Fast và các hệ thống ERP qua API.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j014",
+      "question": "API rate limit gói VinCloud Pro?",
+      "answer": "Pro cho phép 10.000 requests/phút.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j015",
+      "question": "VinAI inference có hỗ trợ batch không?",
+      "answer": "Có, VinAI Platform hỗ trợ batch inference qua job queue.",
+      "context": "",
+      "judge_score": 3
+    },
+    {
+      "id": "j016",
+      "question": "Dữ liệu VinCloud được mã hóa thế nào?",
+      "answer": "AES-256 at rest và TLS 1.3 in transit.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j017",
+      "question": "VinTech có chương trình startup discount không?",
+      "answer": "Có voucher 30% năm đầu cho startup đủ điều kiện.",
+      "context": "",
+      "judge_score": 2
+    },
+    {
+      "id": "j018",
+      "question": "VinERP triển khai on-prem hay cloud?",
+      "answer": "Hỗ trợ cả cloud SaaS và triển khai private cloud.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j019",
+      "question": "Thời gian phản hồi ticket P3?",
+      "answer": "P3 phản hồi trong 24 giờ.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j020",
+      "question": "VinCloud có region ngoài VN không?",
+      "answer": "Hiện tập trung VN; roadmap multi-region 2026.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j021",
+      "question": "VinAI có model proprietary không?",
+      "answer": "Có family VinLM fine-tune trên domain Việt.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j022",
+      "question": "Backup VinCloud lưu tối đa bao lâu?",
+      "answer": "90 ngày theo policy.",
+      "context": "",
+      "judge_score": 3
+    },
+    {
+      "id": "j023",
+      "question": "VinERP có mobile app không?",
+      "answer": "Có app iOS/Android cho phê duyệt workflow.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j024",
+      "question": "Giới hạn file upload VinDrive API?",
+      "answer": "Tối đa 5GB/request với multipart.",
+      "context": "",
+      "judge_score": 3
+    },
+    {
+      "id": "j025",
+      "question": "VinTech R&D chi bao nhiêu % doanh thu?",
+      "answer": "Khoảng 12% doanh thu cho R&D.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j026",
+      "question": "VinCloud Enterprise có dedicated support không?",
+      "answer": "Có TAM và hotline 24/7.",
+      "context": "",
+      "judge_score": 5
+    },
+    {
+      "id": "j027",
+      "question": "VinAI có export ONNX không?",
+      "answer": "Hỗ trợ export ONNX cho một số kiến trúc.",
+      "context": "",
+      "judge_score": 3
+    },
+    {
+      "id": "j028",
+      "question": "Chính sách GDPR-like của VinTech?",
+      "answer": "Áp dụng PDPL VN + DPA theo chuẩn quốc tế.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j029",
+      "question": "VinERP có module nhân sự không?",
+      "answer": "Có module HRM tích hợp chấm công.",
+      "context": "",
+      "judge_score": 4
+    },
+    {
+      "id": "j030",
+      "question": "Latency target API VinCloud?",
+      "answer": "P99 < 200ms edge domestic.",
+      "context": "",
+      "judge_score": 3
+    }
+  ]
+}

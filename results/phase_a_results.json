@@ -1,0 +1,4520 @@
+{
+  "test_set_size": 450,
+  "mock_mode": true,
+  "aggregate": {
+    "faithfulness": 0.7416,
+    "answer_relevancy": 0.7327,
+    "context_precision": 0.7776,
+    "context_recall": 0.7959
+  },
+  "threshold_status": {
+    "faithfulness": "FAIL",
+    "answer_relevancy": "WARN",
+    "context_precision": "PASS",
+    "context_recall": "PASS"
+  },
+  "all_pass": false,
+  "elapsed_sec": 0.0,
+  "per_question": [
+    {
+      "id": "q001",
+      "question": "Xin cho bi?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 29)",
+      "question_type": "simple",
+      "faithfulness": 0.8599,
+      "answer_relevancy": 0.6575,
+      "context_precision": 0.6963,
+      "context_recall": 0.717,
+      "composite": 0.7326
+    },
+    {
+      "id": "q002",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 145)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3178,
+      "answer_relevancy": 0.5062,
+      "context_precision": 0.6304,
+      "context_recall": 0.7766,
+      "composite": 0.5577
+    },
+    {
+      "id": "q003",
+      "question": "Xem x?t t?nh hu?ng h?y t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 135)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7066,
+      "answer_relevancy": 0.7097,
+      "context_precision": 0.8275,
+      "context_recall": 0.8135,
+      "composite": 0.7643
+    },
+    {
+      "id": "q004",
+      "question": "Tr?nh b?y v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 124)",
+      "question_type": "simple",
+      "faithfulness": 0.8473,
+      "answer_relevancy": 0.8928,
+      "context_precision": 0.6023,
+      "context_recall": 0.8917,
+      "composite": 0.8085
+    },
+    {
+      "id": "q005",
+      "question": "T? n?i dung ?? cho VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 74)",
+      "question_type": "simple",
+      "faithfulness": 0.2583,
+      "answer_relevancy": 0.4558,
+      "context_precision": 0.935,
+      "context_recall": 0.751,
+      "composite": 0.6
+    },
+    {
+      "id": "q006",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 129)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8509,
+      "answer_relevancy": 0.8921,
+      "context_precision": 0.8554,
+      "context_recall": 0.8109,
+      "composite": 0.8523
+    },
+    {
+      "id": "q007",
+      "question": "Khi Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 72)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7946,
+      "answer_relevancy": 0.8156,
+      "context_precision": 0.8903,
+      "context_recall": 0.8356,
+      "composite": 0.834
+    },
+    {
+      "id": "q008",
+      "question": "H?y ??c t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 1)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8443,
+      "answer_relevancy": 0.8614,
+      "context_precision": 0.616,
+      "context_recall": 0.7184,
+      "composite": 0.76
+    },
+    {
+      "id": "q009",
+      "question": "N?u h?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 75)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7199,
+      "answer_relevancy": 0.7198,
+      "context_precision": 0.6354,
+      "context_recall": 0.7334,
+      "composite": 0.7021
+    },
+    {
+      "id": "q010",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 131)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7912,
+      "answer_relevancy": 0.7611,
+      "context_precision": 0.6733,
+      "context_recall": 0.7301,
+      "composite": 0.7389
+    },
+    {
+      "id": "q011",
+      "question": "T? n?i dung ?? cho v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 41)",
+      "question_type": "simple",
+      "faithfulness": 0.3567,
+      "answer_relevancy": 0.5803,
+      "context_precision": 0.6599,
+      "context_recall": 0.8687,
+      "composite": 0.6164
+    },
+    {
+      "id": "q012",
+      "question": "H?y ??i chi?u v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 92)",
+      "question_type": "multi_context",
+      "faithfulness": 0.86,
+      "answer_relevancy": 0.8171,
+      "context_precision": 0.8396,
+      "context_recall": 0.9029,
+      "composite": 0.8549
+    },
+    {
+      "id": "q013",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 16)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7573,
+      "answer_relevancy": 0.6596,
+      "context_precision": 0.7104,
+      "context_recall": 0.7303,
+      "composite": 0.7144
+    },
+    {
+      "id": "q014",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 133)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9357,
+      "answer_relevancy": 0.9129,
+      "context_precision": 0.7101,
+      "context_recall": 0.8466,
+      "composite": 0.8514
+    },
+    {
+      "id": "q015",
+      "question": "??c th?ng tin v? cho bi?t gi?p t?i Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 96)",
+      "question_type": "simple",
+      "faithfulness": 0.9286,
+      "answer_relevancy": 0.7877,
+      "context_precision": 0.6927,
+      "context_recall": 0.724,
+      "composite": 0.7832
+    },
+    {
+      "id": "q016",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 32)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7657,
+      "answer_relevancy": 0.8254,
+      "context_precision": 0.9142,
+      "context_recall": 0.7698,
+      "composite": 0.8188
+    },
+    {
+      "id": "q017",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 53)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4635,
+      "answer_relevancy": 0.5119,
+      "context_precision": 0.6318,
+      "context_recall": 0.6641,
+      "composite": 0.5678
+    },
+    {
+      "id": "q018",
+      "question": "M? t? ng?n xin h?y VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 50)",
+      "question_type": "simple",
+      "faithfulness": 0.8055,
+      "answer_relevancy": 0.6691,
+      "context_precision": 0.7336,
+      "context_recall": 0.9488,
+      "composite": 0.7893
+    },
+    {
+      "id": "q019",
+      "question": "N?u Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 54)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9428,
+      "answer_relevancy": 0.9082,
+      "context_precision": 0.604,
+      "context_recall": 0.8662,
+      "composite": 0.8303
+    },
+    {
+      "id": "q020",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 116)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8342,
+      "answer_relevancy": 0.73,
+      "context_precision": 0.8243,
+      "context_recall": 0.6835,
+      "composite": 0.768
+    },
+    {
+      "id": "q021",
+      "question": "Gi?i th?ch ng?n g?n VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 37)",
+      "question_type": "simple",
+      "faithfulness": 0.8134,
+      "answer_relevancy": 0.9361,
+      "context_precision": 0.9065,
+      "context_recall": 0.729,
+      "composite": 0.8463
+    },
+    {
+      "id": "q022",
+      "question": "H?y ??c t?nh h?y t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 144)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7447,
+      "answer_relevancy": 0.9238,
+      "context_precision": 0.9047,
+      "context_recall": 0.7395,
+      "composite": 0.8282
+    },
+    {
+      "id": "q023",
+      "question": "Ph?n t?ch v? cho bi?t Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 102)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8522,
+      "answer_relevancy": 0.6959,
+      "context_precision": 0.8669,
+      "context_recall": 0.8118,
+      "composite": 0.8067
+    },
+    {
+      "id": "q024",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 100)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8326,
+      "answer_relevancy": 0.6502,
+      "context_precision": 0.7135,
+      "context_recall": 0.6558,
+      "composite": 0.713
+    },
+    {
+      "id": "q025",
+      "question": "M? t? ng?n Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 10)",
+      "question_type": "simple",
+      "faithfulness": 0.9197,
+      "answer_relevancy": 0.8995,
+      "context_precision": 0.7076,
+      "context_recall": 0.6674,
+      "composite": 0.7985
+    },
+    {
+      "id": "q026",
+      "question": "Cho t?i bi?t v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 111)",
+      "question_type": "simple",
+      "faithfulness": 0.9367,
+      "answer_relevancy": 0.6757,
+      "context_precision": 0.7701,
+      "context_recall": 0.6708,
+      "composite": 0.7633
+    },
+    {
+      "id": "q027",
+      "question": "T? n?i dung ?? cho ? VinTech VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 132)",
+      "question_type": "simple",
+      "faithfulness": 0.8915,
+      "answer_relevancy": 0.6885,
+      "context_precision": 0.7663,
+      "context_recall": 0.8149,
+      "composite": 0.7903
+    },
+    {
+      "id": "q028",
+      "question": "H?y cho bi?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 75)",
+      "question_type": "simple",
+      "faithfulness": 0.9181,
+      "answer_relevancy": 0.7769,
+      "context_precision": 0.6741,
+      "context_recall": 0.8118,
+      "composite": 0.7952
+    },
+    {
+      "id": "q029",
+      "question": "Gi?i th?ch ng?n g?n v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 19)",
+      "question_type": "simple",
+      "faithfulness": 0.7503,
+      "answer_relevancy": 0.7435,
+      "context_precision": 0.9483,
+      "context_recall": 0.845,
+      "composite": 0.8218
+    },
+    {
+      "id": "q030",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 107)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8294,
+      "answer_relevancy": 0.6863,
+      "context_precision": 0.6786,
+      "context_recall": 0.7514,
+      "composite": 0.7364
+    },
+    {
+      "id": "q031",
+      "question": "D?a tr?n d? li?u Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 9)",
+      "question_type": "simple",
+      "faithfulness": 0.7575,
+      "answer_relevancy": 0.7161,
+      "context_precision": 0.6248,
+      "context_recall": 0.8393,
+      "composite": 0.7344
+    },
+    {
+      "id": "q032",
+      "question": "H?y t?ng h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 14)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9264,
+      "answer_relevancy": 0.9079,
+      "context_precision": 0.6248,
+      "context_recall": 0.7214,
+      "composite": 0.7951
+    },
+    {
+      "id": "q033",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 126)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7536,
+      "answer_relevancy": 0.6897,
+      "context_precision": 0.9274,
+      "context_recall": 0.8213,
+      "composite": 0.798
+    },
+    {
+      "id": "q034",
+      "question": "H?y cho bi?t v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 39)",
+      "question_type": "simple",
+      "faithfulness": 0.8962,
+      "answer_relevancy": 0.8922,
+      "context_precision": 0.6666,
+      "context_recall": 0.6791,
+      "composite": 0.7835
+    },
+    {
+      "id": "q035",
+      "question": "X?c ??nh theo suy lu?n h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 35)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8059,
+      "answer_relevancy": 0.7901,
+      "context_precision": 0.8552,
+      "context_recall": 0.852,
+      "composite": 0.8258
+    },
+    {
+      "id": "q036",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 144)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7246,
+      "answer_relevancy": 0.7708,
+      "context_precision": 0.7188,
+      "context_recall": 0.9085,
+      "composite": 0.7807
+    },
+    {
+      "id": "q037",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 70)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7476,
+      "answer_relevancy": 0.7846,
+      "context_precision": 0.7477,
+      "context_recall": 0.7336,
+      "composite": 0.7533
+    },
+    {
+      "id": "q038",
+      "question": "N?u h?y k?t lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 34)",
+      "question_type": "reasoning",
+      "faithfulness": 0.5583,
+      "answer_relevancy": 0.5095,
+      "context_precision": 0.9015,
+      "context_recall": 0.8151,
+      "composite": 0.6961
+    },
+    {
+      "id": "q039",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 96)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9422,
+      "answer_relevancy": 0.9279,
+      "context_precision": 0.897,
+      "context_recall": 0.6999,
+      "composite": 0.8668
+    },
+    {
+      "id": "q040",
+      "question": "T?ng h?p v? k?t lu?n h?y t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 23)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7534,
+      "answer_relevancy": 0.7703,
+      "context_precision": 0.6205,
+      "context_recall": 0.7637,
+      "composite": 0.727
+    },
+    {
+      "id": "q041",
+      "question": "Cho m?nh bi?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 68)",
+      "question_type": "simple",
+      "faithfulness": 0.7663,
+      "answer_relevancy": 0.8852,
+      "context_precision": 0.7593,
+      "context_recall": 0.7769,
+      "composite": 0.7969
+    },
+    {
+      "id": "q042",
+      "question": "M? t? ng?n v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 17)",
+      "question_type": "simple",
+      "faithfulness": 0.9489,
+      "answer_relevancy": 0.8167,
+      "context_precision": 0.8514,
+      "context_recall": 0.6964,
+      "composite": 0.8284
+    },
+    {
+      "id": "q043",
+      "question": "Xem x?t t?nh hu?ng Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 33)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4478,
+      "answer_relevancy": 0.4538,
+      "context_precision": 0.7898,
+      "context_recall": 0.8744,
+      "composite": 0.6414
+    },
+    {
+      "id": "q044",
+      "question": "H?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 117)",
+      "question_type": "multi_context",
+      "faithfulness": 0.437,
+      "answer_relevancy": 0.4201,
+      "context_precision": 0.9363,
+      "context_recall": 0.674,
+      "composite": 0.6168
+    },
+    {
+      "id": "q045",
+      "question": "Trong tr??ng h?p Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 78)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7588,
+      "answer_relevancy": 0.686,
+      "context_precision": 0.9116,
+      "context_recall": 0.7239,
+      "composite": 0.7701
+    },
+    {
+      "id": "q046",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 114)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8548,
+      "answer_relevancy": 0.7758,
+      "context_precision": 0.8043,
+      "context_recall": 0.8068,
+      "composite": 0.8104
+    },
+    {
+      "id": "q047",
+      "question": "D?a v?o d? li?u, h?y suy ra Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 21)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7511,
+      "answer_relevancy": 0.8649,
+      "context_precision": 0.6835,
+      "context_recall": 0.7687,
+      "composite": 0.767
+    },
+    {
+      "id": "q048",
+      "question": "N?u v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 52)",
+      "question_type": "reasoning",
+      "faithfulness": 0.775,
+      "answer_relevancy": 0.7449,
+      "context_precision": 0.8632,
+      "context_recall": 0.6718,
+      "composite": 0.7637
+    },
+    {
+      "id": "q049",
+      "question": "H?y cho bi?t v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 54)",
+      "question_type": "simple",
+      "faithfulness": 0.9496,
+      "answer_relevancy": 0.9488,
+      "context_precision": 0.6256,
+      "context_recall": 0.7139,
+      "composite": 0.8095
+    },
+    {
+      "id": "q050",
+      "question": "H?y ph?n t?ch k?t h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 31)",
+      "question_type": "multi_context",
+      "faithfulness": 0.5134,
+      "answer_relevancy": 0.5587,
+      "context_precision": 0.9077,
+      "context_recall": 0.7609,
+      "composite": 0.6852
+    },
+    {
+      "id": "q051",
+      "question": "Cho m?nh bi?t v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 85)",
+      "question_type": "simple",
+      "faithfulness": 0.8529,
+      "answer_relevancy": 0.9462,
+      "context_precision": 0.8289,
+      "context_recall": 0.6523,
+      "composite": 0.8201
+    },
+    {
+      "id": "q052",
+      "question": "D?a v?o d? li?u, h?y suy ra v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 41)",
+      "question_type": "reasoning",
+      "faithfulness": 0.2573,
+      "answer_relevancy": 0.4805,
+      "context_precision": 0.9286,
+      "context_recall": 0.6903,
+      "composite": 0.5892
+    },
+    {
+      "id": "q053",
+      "question": "Theo t?i li?u v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 83)",
+      "question_type": "simple",
+      "faithfulness": 0.7681,
+      "answer_relevancy": 0.8314,
+      "context_precision": 0.8512,
+      "context_recall": 0.7111,
+      "composite": 0.7904
+    },
+    {
+      "id": "q054",
+      "question": "Gi?i th?ch ng?n g?n xin h?y Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 105)",
+      "question_type": "simple",
+      "faithfulness": 0.3271,
+      "answer_relevancy": 0.3847,
+      "context_precision": 0.9169,
+      "context_recall": 0.9038,
+      "composite": 0.6331
+    },
+    {
+      "id": "q055",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 95)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7009,
+      "answer_relevancy": 0.8813,
+      "context_precision": 0.823,
+      "context_recall": 0.7286,
+      "composite": 0.7834
+    },
+    {
+      "id": "q056",
+      "question": "H?y ??i chi?u h?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 2)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8379,
+      "answer_relevancy": 0.7783,
+      "context_precision": 0.6034,
+      "context_recall": 0.6726,
+      "composite": 0.723
+    },
+    {
+      "id": "q057",
+      "question": "X?c ??nh theo suy lu?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 83)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3132,
+      "answer_relevancy": 0.4007,
+      "context_precision": 0.8921,
+      "context_recall": 0.8248,
+      "composite": 0.6077
+    },
+    {
+      "id": "q058",
+      "question": "Suy ra h?y suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 8)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9247,
+      "answer_relevancy": 0.8888,
+      "context_precision": 0.9012,
+      "context_recall": 0.9197,
+      "composite": 0.9086
+    },
+    {
+      "id": "q059",
+      "question": "Gi? s? v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 103)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7624,
+      "answer_relevancy": 0.6808,
+      "context_precision": 0.873,
+      "context_recall": 0.9152,
+      "composite": 0.8079
+    },
+    {
+      "id": "q060",
+      "question": "Tr?nh b?y v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 16)",
+      "question_type": "simple",
+      "faithfulness": 0.8552,
+      "answer_relevancy": 0.6964,
+      "context_precision": 0.9255,
+      "context_recall": 0.9094,
+      "composite": 0.8466
+    },
+    {
+      "id": "q061",
+      "question": "X?c ??nh theo b?n Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 45)",
+      "question_type": "simple",
+      "faithfulness": 0.9027,
+      "answer_relevancy": 0.9144,
+      "context_precision": 0.6087,
+      "context_recall": 0.871,
+      "composite": 0.8242
+    },
+    {
+      "id": "q062",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 3)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9327,
+      "answer_relevancy": 0.8907,
+      "context_precision": 0.9024,
+      "context_recall": 0.8932,
+      "composite": 0.9048
+    },
+    {
+      "id": "q063",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 143)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8968,
+      "answer_relevancy": 0.6824,
+      "context_precision": 0.9053,
+      "context_recall": 0.9076,
+      "composite": 0.848
+    },
+    {
+      "id": "q064",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 89)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9041,
+      "answer_relevancy": 0.7881,
+      "context_precision": 0.7068,
+      "context_recall": 0.8886,
+      "composite": 0.8219
+    },
+    {
+      "id": "q065",
+      "question": "H?y cho bi?t theo b?n Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 109)",
+      "question_type": "simple",
+      "faithfulness": 0.7059,
+      "answer_relevancy": 0.7079,
+      "context_precision": 0.7149,
+      "context_recall": 0.9093,
+      "composite": 0.7595
+    },
+    {
+      "id": "q066",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 10)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7698,
+      "answer_relevancy": 0.8424,
+      "context_precision": 0.7399,
+      "context_recall": 0.9443,
+      "composite": 0.8241
+    },
+    {
+      "id": "q067",
+      "question": "Gi? s? v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 38)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9348,
+      "answer_relevancy": 0.6846,
+      "context_precision": 0.9396,
+      "context_recall": 0.7036,
+      "composite": 0.8157
+    },
+    {
+      "id": "q068",
+      "question": "T?ng h?p v? k?t lu?n h?y t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 120)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7664,
+      "answer_relevancy": 0.6825,
+      "context_precision": 0.7521,
+      "context_recall": 0.8686,
+      "composite": 0.7674
+    },
+    {
+      "id": "q069",
+      "question": "X?c ??nh r? xin h?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 61)",
+      "question_type": "simple",
+      "faithfulness": 0.8516,
+      "answer_relevancy": 0.8034,
+      "context_precision": 0.7348,
+      "context_recall": 0.823,
+      "composite": 0.8032
+    },
+    {
+      "id": "q070",
+      "question": "??c th?ng tin v? cho bi?t v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 135)",
+      "question_type": "simple",
+      "faithfulness": 0.8772,
+      "answer_relevancy": 0.6505,
+      "context_precision": 0.924,
+      "context_recall": 0.8115,
+      "composite": 0.8158
+    },
+    {
+      "id": "q071",
+      "question": "Vui l?ng n?u vui l?ng Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 93)",
+      "question_type": "simple",
+      "faithfulness": 0.8855,
+      "answer_relevancy": 0.8512,
+      "context_precision": 0.7275,
+      "context_recall": 0.671,
+      "composite": 0.7838
+    },
+    {
+      "id": "q072",
+      "question": "X?c ??nh r? Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 53)",
+      "question_type": "simple",
+      "faithfulness": 0.7826,
+      "answer_relevancy": 0.7442,
+      "context_precision": 0.8968,
+      "context_recall": 0.8659,
+      "composite": 0.8224
+    },
+    {
+      "id": "q073",
+      "question": "Khi h?y x?c ??nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 80)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3312,
+      "answer_relevancy": 0.5269,
+      "context_precision": 0.7408,
+      "context_recall": 0.7387,
+      "composite": 0.5844
+    },
+    {
+      "id": "q074",
+      "question": "T?ng h?p v? k?t lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 31)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8693,
+      "answer_relevancy": 0.9208,
+      "context_precision": 0.8154,
+      "context_recall": 0.7403,
+      "composite": 0.8365
+    },
+    {
+      "id": "q075",
+      "question": "L?m r? v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 25)",
+      "question_type": "simple",
+      "faithfulness": 0.7001,
+      "answer_relevancy": 0.7361,
+      "context_precision": 0.7505,
+      "context_recall": 0.824,
+      "composite": 0.7527
+    },
+    {
+      "id": "q076",
+      "question": "Theo t?i li?u Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 129)",
+      "question_type": "simple",
+      "faithfulness": 0.8162,
+      "answer_relevancy": 0.7826,
+      "context_precision": 0.6748,
+      "context_recall": 0.792,
+      "composite": 0.7664
+    },
+    {
+      "id": "q077",
+      "question": "Trong tr??ng h?p v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 92)",
+      "question_type": "reasoning",
+      "faithfulness": 0.899,
+      "answer_relevancy": 0.7009,
+      "context_precision": 0.6297,
+      "context_recall": 0.8046,
+      "composite": 0.7586
+    },
+    {
+      "id": "q078",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 85)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7838,
+      "answer_relevancy": 0.8955,
+      "context_precision": 0.8629,
+      "context_recall": 0.8518,
+      "composite": 0.8485
+    },
+    {
+      "id": "q079",
+      "question": "M? t? ng?n xin h?y Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 81)",
+      "question_type": "simple",
+      "faithfulness": 0.7498,
+      "answer_relevancy": 0.6573,
+      "context_precision": 0.6857,
+      "context_recall": 0.7925,
+      "composite": 0.7213
+    },
+    {
+      "id": "q080",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 90)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7182,
+      "answer_relevancy": 0.7743,
+      "context_precision": 0.8204,
+      "context_recall": 0.7083,
+      "composite": 0.7553
+    },
+    {
+      "id": "q081",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 64)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8236,
+      "answer_relevancy": 0.7232,
+      "context_precision": 0.8296,
+      "context_recall": 0.6517,
+      "composite": 0.757
+    },
+    {
+      "id": "q082",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 79)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8925,
+      "answer_relevancy": 0.682,
+      "context_precision": 0.7488,
+      "context_recall": 0.7028,
+      "composite": 0.7565
+    },
+    {
+      "id": "q083",
+      "question": "Xin cho bi?t gi?p t?i Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 34)",
+      "question_type": "simple",
+      "faithfulness": 0.8295,
+      "answer_relevancy": 0.6651,
+      "context_precision": 0.6872,
+      "context_recall": 0.9045,
+      "composite": 0.7716
+    },
+    {
+      "id": "q084",
+      "question": "Gi?i th?ch ng?n g?n v? Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 46)",
+      "question_type": "simple",
+      "faithfulness": 0.9004,
+      "answer_relevancy": 0.8503,
+      "context_precision": 0.9458,
+      "context_recall": 0.8286,
+      "composite": 0.8813
+    },
+    {
+      "id": "q085",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 1)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9229,
+      "answer_relevancy": 0.8338,
+      "context_precision": 0.8517,
+      "context_recall": 0.8014,
+      "composite": 0.8525
+    },
+    {
+      "id": "q086",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh h?y li?n k?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 127)",
+      "question_type": "multi_context",
+      "faithfulness": 0.837,
+      "answer_relevancy": 0.9192,
+      "context_precision": 0.8603,
+      "context_recall": 0.7924,
+      "composite": 0.8522
+    },
+    {
+      "id": "q087",
+      "question": "So s?nh xuy?n su?t c?c context h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 24)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7618,
+      "answer_relevancy": 0.8413,
+      "context_precision": 0.868,
+      "context_recall": 0.8064,
+      "composite": 0.8194
+    },
+    {
+      "id": "q088",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 46)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7686,
+      "answer_relevancy": 0.6732,
+      "context_precision": 0.7,
+      "context_recall": 0.7315,
+      "composite": 0.7184
+    },
+    {
+      "id": "q089",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 8)",
+      "question_type": "multi_context",
+      "faithfulness": 0.835,
+      "answer_relevancy": 0.6915,
+      "context_precision": 0.6809,
+      "context_recall": 0.8582,
+      "composite": 0.7664
+    },
+    {
+      "id": "q090",
+      "question": "H?y ph?n t?ch k?t h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 98)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7161,
+      "answer_relevancy": 0.7723,
+      "context_precision": 0.7899,
+      "context_recall": 0.7747,
+      "composite": 0.7632
+    },
+    {
+      "id": "q091",
+      "question": "H?y t?ng h?p h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 37)",
+      "question_type": "multi_context",
+      "faithfulness": 0.805,
+      "answer_relevancy": 0.9215,
+      "context_precision": 0.8044,
+      "context_recall": 0.8587,
+      "composite": 0.8474
+    },
+    {
+      "id": "q092",
+      "question": "Gi?i th?ch ng?n g?n v? Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 49)",
+      "question_type": "simple",
+      "faithfulness": 0.8914,
+      "answer_relevancy": 0.7641,
+      "context_precision": 0.6021,
+      "context_recall": 0.7555,
+      "composite": 0.7533
+    },
+    {
+      "id": "q093",
+      "question": "Gi?i th?ch ng?n g?n Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 86)",
+      "question_type": "simple",
+      "faithfulness": 0.9134,
+      "answer_relevancy": 0.936,
+      "context_precision": 0.7467,
+      "context_recall": 0.8743,
+      "composite": 0.8676
+    },
+    {
+      "id": "q094",
+      "question": "Ph?i h?p d? li?u v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 110)",
+      "question_type": "multi_context",
+      "faithfulness": 0.341,
+      "answer_relevancy": 0.4324,
+      "context_precision": 0.6768,
+      "context_recall": 0.7808,
+      "composite": 0.5577
+    },
+    {
+      "id": "q095",
+      "question": "Tr?nh b?y vui l?ng Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 73)",
+      "question_type": "simple",
+      "faithfulness": 0.8011,
+      "answer_relevancy": 0.6995,
+      "context_precision": 0.7636,
+      "context_recall": 0.6883,
+      "composite": 0.7381
+    },
+    {
+      "id": "q096",
+      "question": "H?y suy lu?n h?y suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 51)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7067,
+      "answer_relevancy": 0.7682,
+      "context_precision": 0.7975,
+      "context_recall": 0.6581,
+      "composite": 0.7327
+    },
+    {
+      "id": "q097",
+      "question": "H?y ph?n t?ch k?t h?p h?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 76)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7339,
+      "answer_relevancy": 0.7885,
+      "context_precision": 0.6176,
+      "context_recall": 0.7637,
+      "composite": 0.7259
+    },
+    {
+      "id": "q098",
+      "question": "H?y suy lu?n h?y k?t lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 28)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7817,
+      "answer_relevancy": 0.8784,
+      "context_precision": 0.7327,
+      "context_recall": 0.8756,
+      "composite": 0.8171
+    },
+    {
+      "id": "q099",
+      "question": "So s?nh v? suy ra h?y li?n k?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 83)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7631,
+      "answer_relevancy": 0.6746,
+      "context_precision": 0.6068,
+      "context_recall": 0.8118,
+      "composite": 0.7141
+    },
+    {
+      "id": "q100",
+      "question": "X?c ??nh v? Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 12)",
+      "question_type": "simple",
+      "faithfulness": 0.7875,
+      "answer_relevancy": 0.845,
+      "context_precision": 0.8734,
+      "context_recall": 0.8455,
+      "composite": 0.8379
+    },
+    {
+      "id": "q101",
+      "question": "Ph?n t?ch v? cho bi?t Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 108)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4695,
+      "answer_relevancy": 0.404,
+      "context_precision": 0.6071,
+      "context_recall": 0.6957,
+      "composite": 0.5441
+    },
+    {
+      "id": "q102",
+      "question": "H?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 75)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7545,
+      "answer_relevancy": 0.8598,
+      "context_precision": 0.8684,
+      "context_recall": 0.7003,
+      "composite": 0.7958
+    },
+    {
+      "id": "q103",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 7)",
+      "question_type": "multi_context",
+      "faithfulness": 0.2729,
+      "answer_relevancy": 0.3378,
+      "context_precision": 0.8868,
+      "context_recall": 0.9394,
+      "composite": 0.6092
+    },
+    {
+      "id": "q104",
+      "question": "So s?nh xuy?n su?t c?c context h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 60)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4409,
+      "answer_relevancy": 0.5514,
+      "context_precision": 0.7388,
+      "context_recall": 0.8645,
+      "composite": 0.6489
+    },
+    {
+      "id": "q105",
+      "question": "H?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 28)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4318,
+      "answer_relevancy": 0.5597,
+      "context_precision": 0.8976,
+      "context_recall": 0.8301,
+      "composite": 0.6798
+    },
+    {
+      "id": "q106",
+      "question": "Cho m?nh bi?t vui l?ng Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 118)",
+      "question_type": "simple",
+      "faithfulness": 0.7868,
+      "answer_relevancy": 0.7785,
+      "context_precision": 0.7297,
+      "context_recall": 0.8018,
+      "composite": 0.7742
+    },
+    {
+      "id": "q107",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 102)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9124,
+      "answer_relevancy": 0.8967,
+      "context_precision": 0.6369,
+      "context_recall": 0.9382,
+      "composite": 0.8461
+    },
+    {
+      "id": "q108",
+      "question": "Trong tr??ng h?p h?y d? ?o?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 25)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9072,
+      "answer_relevancy": 0.8622,
+      "context_precision": 0.7524,
+      "context_recall": 0.8701,
+      "composite": 0.848
+    },
+    {
+      "id": "q109",
+      "question": "Ph?n t?ch v? cho bi?t h?y t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 98)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7675,
+      "answer_relevancy": 0.8925,
+      "context_precision": 0.7884,
+      "context_recall": 0.795,
+      "composite": 0.8108
+    },
+    {
+      "id": "q110",
+      "question": "So s?nh v? suy ra v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 115)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4983,
+      "answer_relevancy": 0.3457,
+      "context_precision": 0.8981,
+      "context_recall": 0.8992,
+      "composite": 0.6603
+    },
+    {
+      "id": "q111",
+      "question": "Trong tr??ng h?p Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 65)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8162,
+      "answer_relevancy": 0.8331,
+      "context_precision": 0.7326,
+      "context_recall": 0.6586,
+      "composite": 0.7601
+    },
+    {
+      "id": "q112",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 5)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7455,
+      "answer_relevancy": 0.7136,
+      "context_precision": 0.8792,
+      "context_recall": 0.7521,
+      "composite": 0.7726
+    },
+    {
+      "id": "q113",
+      "question": "H?y suy lu?n v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 49)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4517,
+      "answer_relevancy": 0.4006,
+      "context_precision": 0.6036,
+      "context_recall": 0.9344,
+      "composite": 0.5976
+    },
+    {
+      "id": "q114",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 40)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8895,
+      "answer_relevancy": 0.8572,
+      "context_precision": 0.8261,
+      "context_recall": 0.7972,
+      "composite": 0.8425
+    },
+    {
+      "id": "q115",
+      "question": "Ph?i h?p d? li?u v? h?y ph?n t?ch Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 61)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7233,
+      "answer_relevancy": 0.7165,
+      "context_precision": 0.8421,
+      "context_recall": 0.7419,
+      "composite": 0.7559
+    },
+    {
+      "id": "q116",
+      "question": "M? t? ng?n v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 94)",
+      "question_type": "simple",
+      "faithfulness": 0.8183,
+      "answer_relevancy": 0.8093,
+      "context_precision": 0.7489,
+      "context_recall": 0.8738,
+      "composite": 0.8126
+    },
+    {
+      "id": "q117",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 97)",
+      "question_type": "multi_context",
+      "faithfulness": 0.2941,
+      "answer_relevancy": 0.4101,
+      "context_precision": 0.688,
+      "context_recall": 0.6862,
+      "composite": 0.5196
+    },
+    {
+      "id": "q118",
+      "question": "H?y t?ng h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 66)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8905,
+      "answer_relevancy": 0.7055,
+      "context_precision": 0.6757,
+      "context_recall": 0.7953,
+      "composite": 0.7668
+    },
+    {
+      "id": "q119",
+      "question": "Gi?i th?ch ng?n g?n v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 144)",
+      "question_type": "simple",
+      "faithfulness": 0.3477,
+      "answer_relevancy": 0.3664,
+      "context_precision": 0.699,
+      "context_recall": 0.6802,
+      "composite": 0.5233
+    },
+    {
+      "id": "q120",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 146)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7035,
+      "answer_relevancy": 0.8102,
+      "context_precision": 0.696,
+      "context_recall": 0.9423,
+      "composite": 0.788
+    },
+    {
+      "id": "q121",
+      "question": "L?m r? vui l?ng Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 59)",
+      "question_type": "simple",
+      "faithfulness": 0.8744,
+      "answer_relevancy": 0.6879,
+      "context_precision": 0.904,
+      "context_recall": 0.7973,
+      "composite": 0.8159
+    },
+    {
+      "id": "q122",
+      "question": "H?y cho bi?t gi?p t?i VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 107)",
+      "question_type": "simple",
+      "faithfulness": 0.4912,
+      "answer_relevancy": 0.4297,
+      "context_precision": 0.7542,
+      "context_recall": 0.7053,
+      "composite": 0.5951
+    },
+    {
+      "id": "q123",
+      "question": "H?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 136)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3122,
+      "answer_relevancy": 0.4381,
+      "context_precision": 0.6259,
+      "context_recall": 0.8388,
+      "composite": 0.5538
+    },
+    {
+      "id": "q124",
+      "question": "Ph?n t?ch v? cho bi?t h?y t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 138)",
+      "question_type": "reasoning",
+      "faithfulness": 0.776,
+      "answer_relevancy": 0.9482,
+      "context_precision": 0.6415,
+      "context_recall": 0.8793,
+      "composite": 0.8112
+    },
+    {
+      "id": "q125",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 132)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8977,
+      "answer_relevancy": 0.7177,
+      "context_precision": 0.7829,
+      "context_recall": 0.7852,
+      "composite": 0.7959
+    },
+    {
+      "id": "q126",
+      "question": "X?c ??nh theo suy lu?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 101)",
+      "question_type": "reasoning",
+      "faithfulness": 0.915,
+      "answer_relevancy": 0.947,
+      "context_precision": 0.7069,
+      "context_recall": 0.8363,
+      "composite": 0.8513
+    },
+    {
+      "id": "q127",
+      "question": "Khi v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 12)",
+      "question_type": "reasoning",
+      "faithfulness": 0.885,
+      "answer_relevancy": 0.9343,
+      "context_precision": 0.6727,
+      "context_recall": 0.7133,
+      "composite": 0.8013
+    },
+    {
+      "id": "q128",
+      "question": "Trong tr??ng h?p Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 56)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7393,
+      "answer_relevancy": 0.7021,
+      "context_precision": 0.6263,
+      "context_recall": 0.6508,
+      "composite": 0.6796
+    },
+    {
+      "id": "q129",
+      "question": "So s?nh v? suy ra v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 23)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8485,
+      "answer_relevancy": 0.7374,
+      "context_precision": 0.681,
+      "context_recall": 0.8621,
+      "composite": 0.7822
+    },
+    {
+      "id": "q130",
+      "question": "X?c ??nh theo suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 85)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8135,
+      "answer_relevancy": 0.8562,
+      "context_precision": 0.9234,
+      "context_recall": 0.8863,
+      "composite": 0.8699
+    },
+    {
+      "id": "q131",
+      "question": "T? n?i dung ?? cho xin h?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 4)",
+      "question_type": "simple",
+      "faithfulness": 0.8653,
+      "answer_relevancy": 0.9301,
+      "context_precision": 0.7488,
+      "context_recall": 0.8134,
+      "composite": 0.8394
+    },
+    {
+      "id": "q132",
+      "question": "Theo t?i li?u theo b?n Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 88)",
+      "question_type": "simple",
+      "faithfulness": 0.9271,
+      "answer_relevancy": 0.898,
+      "context_precision": 0.625,
+      "context_recall": 0.6998,
+      "composite": 0.7875
+    },
+    {
+      "id": "q133",
+      "question": "Theo t?i li?u v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 130)",
+      "question_type": "simple",
+      "faithfulness": 0.8872,
+      "answer_relevancy": 0.8208,
+      "context_precision": 0.701,
+      "context_recall": 0.6873,
+      "composite": 0.7741
+    },
+    {
+      "id": "q134",
+      "question": "D?a v?o d? li?u, h?y suy ra h?y suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 26)",
+      "question_type": "reasoning",
+      "faithfulness": 0.2729,
+      "answer_relevancy": 0.494,
+      "context_precision": 0.7752,
+      "context_recall": 0.7981,
+      "composite": 0.5851
+    },
+    {
+      "id": "q135",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 125)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7806,
+      "answer_relevancy": 0.7251,
+      "context_precision": 0.632,
+      "context_recall": 0.9386,
+      "composite": 0.7691
+    },
+    {
+      "id": "q136",
+      "question": "Trong tr??ng h?p v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 50)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8438,
+      "answer_relevancy": 0.9352,
+      "context_precision": 0.9499,
+      "context_recall": 0.8517,
+      "composite": 0.8951
+    },
+    {
+      "id": "q137",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 88)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7101,
+      "answer_relevancy": 0.8769,
+      "context_precision": 0.7647,
+      "context_recall": 0.8455,
+      "composite": 0.7993
+    },
+    {
+      "id": "q138",
+      "question": "Vui l?ng n?u Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 89)",
+      "question_type": "simple",
+      "faithfulness": 0.3014,
+      "answer_relevancy": 0.4128,
+      "context_precision": 0.8222,
+      "context_recall": 0.7975,
+      "composite": 0.5835
+    },
+    {
+      "id": "q139",
+      "question": "H?y ??c t?nh h?y ??c t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 67)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8675,
+      "answer_relevancy": 0.9073,
+      "context_precision": 0.7154,
+      "context_recall": 0.8581,
+      "composite": 0.8371
+    },
+    {
+      "id": "q140",
+      "question": "Xin cho bi?t theo b?n VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 31)",
+      "question_type": "simple",
+      "faithfulness": 0.9363,
+      "answer_relevancy": 0.8941,
+      "context_precision": 0.7925,
+      "context_recall": 0.7864,
+      "composite": 0.8523
+    },
+    {
+      "id": "q141",
+      "question": "D?a v?o d? li?u, h?y suy ra v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 119)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7808,
+      "answer_relevancy": 0.9411,
+      "context_precision": 0.7415,
+      "context_recall": 0.8044,
+      "composite": 0.8169
+    },
+    {
+      "id": "q142",
+      "question": "Xin cho bi?t v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 27)",
+      "question_type": "simple",
+      "faithfulness": 0.8644,
+      "answer_relevancy": 0.8128,
+      "context_precision": 0.7446,
+      "context_recall": 0.7063,
+      "composite": 0.782
+    },
+    {
+      "id": "q143",
+      "question": "Xem x?t t?nh hu?ng h?y t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 150)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8891,
+      "answer_relevancy": 0.8376,
+      "context_precision": 0.866,
+      "context_recall": 0.7111,
+      "composite": 0.8259
+    },
+    {
+      "id": "q144",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 113)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9319,
+      "answer_relevancy": 0.7814,
+      "context_precision": 0.8444,
+      "context_recall": 0.6864,
+      "composite": 0.811
+    },
+    {
+      "id": "q145",
+      "question": "Gi?i th?ch ng?n g?n ? VinTech Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 51)",
+      "question_type": "simple",
+      "faithfulness": 0.8522,
+      "answer_relevancy": 0.7218,
+      "context_precision": 0.6554,
+      "context_recall": 0.8153,
+      "composite": 0.7612
+    },
+    {
+      "id": "q146",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 27)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3976,
+      "answer_relevancy": 0.5208,
+      "context_precision": 0.9195,
+      "context_recall": 0.7884,
+      "composite": 0.6566
+    },
+    {
+      "id": "q147",
+      "question": "X?c ??nh r? v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 97)",
+      "question_type": "simple",
+      "faithfulness": 0.8792,
+      "answer_relevancy": 0.8027,
+      "context_precision": 0.6957,
+      "context_recall": 0.9004,
+      "composite": 0.8195
+    },
+    {
+      "id": "q148",
+      "question": "Trong tr??ng h?p h?y d? ?o?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 95)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7609,
+      "answer_relevancy": 0.8154,
+      "context_precision": 0.7343,
+      "context_recall": 0.9266,
+      "composite": 0.8093
+    },
+    {
+      "id": "q149",
+      "question": "N?u Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 3)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9198,
+      "answer_relevancy": 0.9092,
+      "context_precision": 0.6967,
+      "context_recall": 0.887,
+      "composite": 0.8532
+    },
+    {
+      "id": "q150",
+      "question": "T?ng h?p v? k?t lu?n v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 53)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9336,
+      "answer_relevancy": 0.8023,
+      "context_precision": 0.8872,
+      "context_recall": 0.7349,
+      "composite": 0.8395
+    },
+    {
+      "id": "q151",
+      "question": "Xin cho bi?t v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 149)",
+      "question_type": "simple",
+      "faithfulness": 0.8467,
+      "answer_relevancy": 0.9497,
+      "context_precision": 0.7714,
+      "context_recall": 0.6946,
+      "composite": 0.8156
+    },
+    {
+      "id": "q152",
+      "question": "Cho t?i bi?t vui l?ng Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 28)",
+      "question_type": "simple",
+      "faithfulness": 0.7863,
+      "answer_relevancy": 0.8156,
+      "context_precision": 0.7902,
+      "context_recall": 0.7866,
+      "composite": 0.7947
+    },
+    {
+      "id": "q153",
+      "question": "H?y cho bi?t gi?p t?i VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 80)",
+      "question_type": "simple",
+      "faithfulness": 0.7472,
+      "answer_relevancy": 0.8592,
+      "context_precision": 0.8001,
+      "context_recall": 0.7201,
+      "composite": 0.7817
+    },
+    {
+      "id": "q154",
+      "question": "N?u Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 121)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7109,
+      "answer_relevancy": 0.8734,
+      "context_precision": 0.8468,
+      "context_recall": 0.8934,
+      "composite": 0.8311
+    },
+    {
+      "id": "q155",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 100)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3903,
+      "answer_relevancy": 0.5172,
+      "context_precision": 0.9433,
+      "context_recall": 0.7986,
+      "composite": 0.6623
+    },
+    {
+      "id": "q156",
+      "question": "So s?nh v? suy ra v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 149)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9174,
+      "answer_relevancy": 0.9123,
+      "context_precision": 0.7541,
+      "context_recall": 0.8078,
+      "composite": 0.8479
+    },
+    {
+      "id": "q157",
+      "question": "So s?nh v? suy ra Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 91)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8806,
+      "answer_relevancy": 0.773,
+      "context_precision": 0.8292,
+      "context_recall": 0.6963,
+      "composite": 0.7948
+    },
+    {
+      "id": "q158",
+      "question": "Ph?i h?p d? li?u v? h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 68)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9423,
+      "answer_relevancy": 0.7516,
+      "context_precision": 0.8424,
+      "context_recall": 0.845,
+      "composite": 0.8453
+    },
+    {
+      "id": "q159",
+      "question": "??c th?ng tin v? cho bi?t v? Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 95)",
+      "question_type": "simple",
+      "faithfulness": 0.9131,
+      "answer_relevancy": 0.9078,
+      "context_precision": 0.733,
+      "context_recall": 0.745,
+      "composite": 0.8247
+    },
+    {
+      "id": "q160",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 65)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8899,
+      "answer_relevancy": 0.9117,
+      "context_precision": 0.6126,
+      "context_recall": 0.6705,
+      "composite": 0.7712
+    },
+    {
+      "id": "q161",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n h?y k?t lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 62)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4559,
+      "answer_relevancy": 0.6282,
+      "context_precision": 0.8614,
+      "context_recall": 0.7802,
+      "composite": 0.6814
+    },
+    {
+      "id": "q162",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 112)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8109,
+      "answer_relevancy": 0.8582,
+      "context_precision": 0.9162,
+      "context_recall": 0.6638,
+      "composite": 0.8123
+    },
+    {
+      "id": "q163",
+      "question": "Suy ra h?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 106)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7733,
+      "answer_relevancy": 0.7625,
+      "context_precision": 0.6509,
+      "context_recall": 0.8093,
+      "composite": 0.749
+    },
+    {
+      "id": "q164",
+      "question": "Cho t?i bi?t Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 30)",
+      "question_type": "simple",
+      "faithfulness": 0.8981,
+      "answer_relevancy": 0.701,
+      "context_precision": 0.6276,
+      "context_recall": 0.9113,
+      "composite": 0.7845
+    },
+    {
+      "id": "q165",
+      "question": "X?c ??nh gi?p t?i Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 122)",
+      "question_type": "simple",
+      "faithfulness": 0.7602,
+      "answer_relevancy": 0.9238,
+      "context_precision": 0.6501,
+      "context_recall": 0.7883,
+      "composite": 0.7806
+    },
+    {
+      "id": "q166",
+      "question": "Suy ra Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 61)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7638,
+      "answer_relevancy": 0.6528,
+      "context_precision": 0.8816,
+      "context_recall": 0.9204,
+      "composite": 0.8047
+    },
+    {
+      "id": "q167",
+      "question": "Theo t?i li?u Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 62)",
+      "question_type": "simple",
+      "faithfulness": 0.7395,
+      "answer_relevancy": 0.7825,
+      "context_precision": 0.7209,
+      "context_recall": 0.8263,
+      "composite": 0.7673
+    },
+    {
+      "id": "q168",
+      "question": "H?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 127)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8061,
+      "answer_relevancy": 0.725,
+      "context_precision": 0.8959,
+      "context_recall": 0.7098,
+      "composite": 0.7842
+    },
+    {
+      "id": "q169",
+      "question": "H?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 71)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8208,
+      "answer_relevancy": 0.7212,
+      "context_precision": 0.8002,
+      "context_recall": 0.8224,
+      "composite": 0.7911
+    },
+    {
+      "id": "q170",
+      "question": "Suy ra Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 140)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7738,
+      "answer_relevancy": 0.9434,
+      "context_precision": 0.8304,
+      "context_recall": 0.7323,
+      "composite": 0.82
+    },
+    {
+      "id": "q171",
+      "question": "X?c ??nh r? v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 52)",
+      "question_type": "simple",
+      "faithfulness": 0.8714,
+      "answer_relevancy": 0.8734,
+      "context_precision": 0.6172,
+      "context_recall": 0.8319,
+      "composite": 0.7985
+    },
+    {
+      "id": "q172",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 77)",
+      "question_type": "multi_context",
+      "faithfulness": 0.926,
+      "answer_relevancy": 0.7359,
+      "context_precision": 0.8796,
+      "context_recall": 0.8321,
+      "composite": 0.8434
+    },
+    {
+      "id": "q173",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 49)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8592,
+      "answer_relevancy": 0.8363,
+      "context_precision": 0.8372,
+      "context_recall": 0.8663,
+      "composite": 0.8497
+    },
+    {
+      "id": "q174",
+      "question": "Vui l?ng n?u v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 11)",
+      "question_type": "simple",
+      "faithfulness": 0.9096,
+      "answer_relevancy": 0.8385,
+      "context_precision": 0.9162,
+      "context_recall": 0.8439,
+      "composite": 0.877
+    },
+    {
+      "id": "q175",
+      "question": "H?y ??i chi?u h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 109)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8102,
+      "answer_relevancy": 0.8239,
+      "context_precision": 0.8563,
+      "context_recall": 0.677,
+      "composite": 0.7919
+    },
+    {
+      "id": "q176",
+      "question": "Xin cho bi?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 18)",
+      "question_type": "simple",
+      "faithfulness": 0.8869,
+      "answer_relevancy": 0.7027,
+      "context_precision": 0.6463,
+      "context_recall": 0.8118,
+      "composite": 0.7619
+    },
+    {
+      "id": "q177",
+      "question": "N?u v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 17)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8327,
+      "answer_relevancy": 0.924,
+      "context_precision": 0.8907,
+      "context_recall": 0.7271,
+      "composite": 0.8436
+    },
+    {
+      "id": "q178",
+      "question": "Vui l?ng n?u v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 58)",
+      "question_type": "simple",
+      "faithfulness": 0.4831,
+      "answer_relevancy": 0.3944,
+      "context_precision": 0.8613,
+      "context_recall": 0.7516,
+      "composite": 0.6226
+    },
+    {
+      "id": "q179",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 59)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9416,
+      "answer_relevancy": 0.908,
+      "context_precision": 0.8535,
+      "context_recall": 0.944,
+      "composite": 0.9118
+    },
+    {
+      "id": "q180",
+      "question": "H?y cho bi?t theo b?n VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 14)",
+      "question_type": "simple",
+      "faithfulness": 0.9011,
+      "answer_relevancy": 0.7597,
+      "context_precision": 0.8767,
+      "context_recall": 0.6542,
+      "composite": 0.7979
+    },
+    {
+      "id": "q181",
+      "question": "M? t? ng?n Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 139)",
+      "question_type": "simple",
+      "faithfulness": 0.8137,
+      "answer_relevancy": 0.8518,
+      "context_precision": 0.8353,
+      "context_recall": 0.8254,
+      "composite": 0.8316
+    },
+    {
+      "id": "q182",
+      "question": "T? n?i dung ?? cho Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 5)",
+      "question_type": "simple",
+      "faithfulness": 0.9351,
+      "answer_relevancy": 0.6825,
+      "context_precision": 0.6818,
+      "context_recall": 0.6575,
+      "composite": 0.7392
+    },
+    {
+      "id": "q183",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 139)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8404,
+      "answer_relevancy": 0.9246,
+      "context_precision": 0.6775,
+      "context_recall": 0.669,
+      "composite": 0.7778
+    },
+    {
+      "id": "q184",
+      "question": "Vui l?ng n?u trong h? th?ng n?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 21)",
+      "question_type": "simple",
+      "faithfulness": 0.9273,
+      "answer_relevancy": 0.7407,
+      "context_precision": 0.7429,
+      "context_recall": 0.6919,
+      "composite": 0.7757
+    },
+    {
+      "id": "q185",
+      "question": "??c th?ng tin v? cho bi?t Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 65)",
+      "question_type": "simple",
+      "faithfulness": 0.3384,
+      "answer_relevancy": 0.4796,
+      "context_precision": 0.634,
+      "context_recall": 0.9162,
+      "composite": 0.5921
+    },
+    {
+      "id": "q186",
+      "question": "Gi? s? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 149)",
+      "question_type": "reasoning",
+      "faithfulness": 0.376,
+      "answer_relevancy": 0.4013,
+      "context_precision": 0.7467,
+      "context_recall": 0.8727,
+      "composite": 0.5992
+    },
+    {
+      "id": "q187",
+      "question": "H?y cho bi?t v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 72)",
+      "question_type": "simple",
+      "faithfulness": 0.8223,
+      "answer_relevancy": 0.7724,
+      "context_precision": 0.933,
+      "context_recall": 0.6598,
+      "composite": 0.7969
+    },
+    {
+      "id": "q188",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 44)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8108,
+      "answer_relevancy": 0.9352,
+      "context_precision": 0.8994,
+      "context_recall": 0.6798,
+      "composite": 0.8313
+    },
+    {
+      "id": "q189",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 87)",
+      "question_type": "reasoning",
+      "faithfulness": 0.2815,
+      "answer_relevancy": 0.6173,
+      "context_precision": 0.7255,
+      "context_recall": 0.7694,
+      "composite": 0.5984
+    },
+    {
+      "id": "q190",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 138)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4362,
+      "answer_relevancy": 0.4016,
+      "context_precision": 0.8246,
+      "context_recall": 0.8291,
+      "composite": 0.6229
+    },
+    {
+      "id": "q191",
+      "question": "So s?nh xuy?n su?t c?c context v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 137)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7315,
+      "answer_relevancy": 0.8194,
+      "context_precision": 0.624,
+      "context_recall": 0.8795,
+      "composite": 0.7636
+    },
+    {
+      "id": "q192",
+      "question": "H?y ??i chi?u h?y ph?n t?ch So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 9)",
+      "question_type": "multi_context",
+      "faithfulness": 0.754,
+      "answer_relevancy": 0.9109,
+      "context_precision": 0.715,
+      "context_recall": 0.6943,
+      "composite": 0.7685
+    },
+    {
+      "id": "q193",
+      "question": "Theo t?i li?u theo b?n Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 84)",
+      "question_type": "simple",
+      "faithfulness": 0.7007,
+      "answer_relevancy": 0.9075,
+      "context_precision": 0.6506,
+      "context_recall": 0.689,
+      "composite": 0.737
+    },
+    {
+      "id": "q194",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t h?y ph?n t?ch So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 17)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7436,
+      "answer_relevancy": 0.8483,
+      "context_precision": 0.609,
+      "context_recall": 0.6545,
+      "composite": 0.7139
+    },
+    {
+      "id": "q195",
+      "question": "Vui l?ng n?u VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 67)",
+      "question_type": "simple",
+      "faithfulness": 0.7595,
+      "answer_relevancy": 0.7471,
+      "context_precision": 0.661,
+      "context_recall": 0.6657,
+      "composite": 0.7083
+    },
+    {
+      "id": "q196",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 34)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8315,
+      "answer_relevancy": 0.8737,
+      "context_precision": 0.7667,
+      "context_recall": 0.8834,
+      "composite": 0.8388
+    },
+    {
+      "id": "q197",
+      "question": "T?m t?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 47)",
+      "question_type": "simple",
+      "faithfulness": 0.7273,
+      "answer_relevancy": 0.8012,
+      "context_precision": 0.9309,
+      "context_recall": 0.663,
+      "composite": 0.7806
+    },
+    {
+      "id": "q198",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 118)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4068,
+      "answer_relevancy": 0.4197,
+      "context_precision": 0.7603,
+      "context_recall": 0.9392,
+      "composite": 0.6315
+    },
+    {
+      "id": "q199",
+      "question": "T? n?i dung ?? cho v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 35)",
+      "question_type": "simple",
+      "faithfulness": 0.4205,
+      "answer_relevancy": 0.3345,
+      "context_precision": 0.9184,
+      "context_recall": 0.672,
+      "composite": 0.5864
+    },
+    {
+      "id": "q200",
+      "question": "Khi VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 115)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7688,
+      "answer_relevancy": 0.8399,
+      "context_precision": 0.7919,
+      "context_recall": 0.7476,
+      "composite": 0.787
+    },
+    {
+      "id": "q201",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 45)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8326,
+      "answer_relevancy": 0.7861,
+      "context_precision": 0.8119,
+      "context_recall": 0.6798,
+      "composite": 0.7776
+    },
+    {
+      "id": "q202",
+      "question": "T? n?i dung ?? cho v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 22)",
+      "question_type": "simple",
+      "faithfulness": 0.9132,
+      "answer_relevancy": 0.8453,
+      "context_precision": 0.8691,
+      "context_recall": 0.8663,
+      "composite": 0.8735
+    },
+    {
+      "id": "q203",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 55)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8129,
+      "answer_relevancy": 0.7185,
+      "context_precision": 0.7186,
+      "context_recall": 0.786,
+      "composite": 0.759
+    },
+    {
+      "id": "q204",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t h?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 124)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4175,
+      "answer_relevancy": 0.3269,
+      "context_precision": 0.8328,
+      "context_recall": 0.7623,
+      "composite": 0.5849
+    },
+    {
+      "id": "q205",
+      "question": "X?c ??nh r? v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 145)",
+      "question_type": "simple",
+      "faithfulness": 0.9079,
+      "answer_relevancy": 0.678,
+      "context_precision": 0.6338,
+      "context_recall": 0.8716,
+      "composite": 0.7728
+    },
+    {
+      "id": "q206",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t h?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 67)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3407,
+      "answer_relevancy": 0.4952,
+      "context_precision": 0.7966,
+      "context_recall": 0.7489,
+      "composite": 0.5954
+    },
+    {
+      "id": "q207",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 86)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8876,
+      "answer_relevancy": 0.9104,
+      "context_precision": 0.8524,
+      "context_recall": 0.9405,
+      "composite": 0.8977
+    },
+    {
+      "id": "q208",
+      "question": "Cho t?i bi?t v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 7)",
+      "question_type": "simple",
+      "faithfulness": 0.7879,
+      "answer_relevancy": 0.8234,
+      "context_precision": 0.6745,
+      "context_recall": 0.847,
+      "composite": 0.7832
+    },
+    {
+      "id": "q209",
+      "question": "??c th?ng tin v? cho bi?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 137)",
+      "question_type": "simple",
+      "faithfulness": 0.7271,
+      "answer_relevancy": 0.9036,
+      "context_precision": 0.7286,
+      "context_recall": 0.8788,
+      "composite": 0.8095
+    },
+    {
+      "id": "q210",
+      "question": "N?u h?y suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 10)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9018,
+      "answer_relevancy": 0.9035,
+      "context_precision": 0.9411,
+      "context_recall": 0.8955,
+      "composite": 0.9105
+    },
+    {
+      "id": "q211",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 35)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8607,
+      "answer_relevancy": 0.6579,
+      "context_precision": 0.9252,
+      "context_recall": 0.8988,
+      "composite": 0.8356
+    },
+    {
+      "id": "q212",
+      "question": "X?c ??nh r? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 120)",
+      "question_type": "simple",
+      "faithfulness": 0.418,
+      "answer_relevancy": 0.4906,
+      "context_precision": 0.7081,
+      "context_recall": 0.7519,
+      "composite": 0.5922
+    },
+    {
+      "id": "q213",
+      "question": "Theo t?i li?u gi?p t?i Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 43)",
+      "question_type": "simple",
+      "faithfulness": 0.8002,
+      "answer_relevancy": 0.6926,
+      "context_precision": 0.8216,
+      "context_recall": 0.6592,
+      "composite": 0.7434
+    },
+    {
+      "id": "q214",
+      "question": "D?a v?o d? li?u, h?y suy ra h?y k?t lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 36)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7538,
+      "answer_relevancy": 0.7759,
+      "context_precision": 0.7193,
+      "context_recall": 0.761,
+      "composite": 0.7525
+    },
+    {
+      "id": "q215",
+      "question": "Tr?nh b?y trong h? th?ng n?y VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 104)",
+      "question_type": "simple",
+      "faithfulness": 0.434,
+      "answer_relevancy": 0.494,
+      "context_precision": 0.6297,
+      "context_recall": 0.6658,
+      "composite": 0.5559
+    },
+    {
+      "id": "q216",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 142)",
+      "question_type": "multi_context",
+      "faithfulness": 0.768,
+      "answer_relevancy": 0.8486,
+      "context_precision": 0.77,
+      "context_recall": 0.7826,
+      "composite": 0.7923
+    },
+    {
+      "id": "q217",
+      "question": "Suy ra v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 24)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8887,
+      "answer_relevancy": 0.6841,
+      "context_precision": 0.7505,
+      "context_recall": 0.735,
+      "composite": 0.7646
+    },
+    {
+      "id": "q218",
+      "question": "Gi? s? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 123)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8217,
+      "answer_relevancy": 0.8501,
+      "context_precision": 0.6159,
+      "context_recall": 0.7686,
+      "composite": 0.7641
+    },
+    {
+      "id": "q219",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u h?y ph?n t?ch Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 134)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7019,
+      "answer_relevancy": 0.7404,
+      "context_precision": 0.6739,
+      "context_recall": 0.6912,
+      "composite": 0.7019
+    },
+    {
+      "id": "q220",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 122)",
+      "question_type": "multi_context",
+      "faithfulness": 0.782,
+      "answer_relevancy": 0.6523,
+      "context_precision": 0.8615,
+      "context_recall": 0.7027,
+      "composite": 0.7496
+    },
+    {
+      "id": "q221",
+      "question": "T?m t?t VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 8)",
+      "question_type": "simple",
+      "faithfulness": 0.4892,
+      "answer_relevancy": 0.3302,
+      "context_precision": 0.8917,
+      "context_recall": 0.8919,
+      "composite": 0.6507
+    },
+    {
+      "id": "q222",
+      "question": "X?c ??nh theo suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 97)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7047,
+      "answer_relevancy": 0.9263,
+      "context_precision": 0.9017,
+      "context_recall": 0.8227,
+      "composite": 0.8389
+    },
+    {
+      "id": "q223",
+      "question": "Tr?nh b?y v? Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 112)",
+      "question_type": "simple",
+      "faithfulness": 0.8774,
+      "answer_relevancy": 0.7753,
+      "context_precision": 0.6403,
+      "context_recall": 0.6563,
+      "composite": 0.7373
+    },
+    {
+      "id": "q224",
+      "question": "T?m t?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 70)",
+      "question_type": "simple",
+      "faithfulness": 0.4982,
+      "answer_relevancy": 0.3952,
+      "context_precision": 0.8912,
+      "context_recall": 0.9259,
+      "composite": 0.6776
+    },
+    {
+      "id": "q225",
+      "question": "D?a v?o d? li?u, h?y suy ra Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 143)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8472,
+      "answer_relevancy": 0.8072,
+      "context_precision": 0.7385,
+      "context_recall": 0.7431,
+      "composite": 0.784
+    },
+    {
+      "id": "q226",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i h?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 12)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7833,
+      "answer_relevancy": 0.7004,
+      "context_precision": 0.7787,
+      "context_recall": 0.6842,
+      "composite": 0.7366
+    },
+    {
+      "id": "q227",
+      "question": "L?m r? v? Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 57)",
+      "question_type": "simple",
+      "faithfulness": 0.9265,
+      "answer_relevancy": 0.7548,
+      "context_precision": 0.8546,
+      "context_recall": 0.8957,
+      "composite": 0.8579
+    },
+    {
+      "id": "q228",
+      "question": "H?y t?ng h?p h?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 56)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7591,
+      "answer_relevancy": 0.6939,
+      "context_precision": 0.669,
+      "context_recall": 0.8307,
+      "composite": 0.7382
+    },
+    {
+      "id": "q229",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 21)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8639,
+      "answer_relevancy": 0.7031,
+      "context_precision": 0.8705,
+      "context_recall": 0.7982,
+      "composite": 0.8089
+    },
+    {
+      "id": "q230",
+      "question": "D?a v?o d? li?u, h?y suy ra v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 124)",
+      "question_type": "reasoning",
+      "faithfulness": 0.89,
+      "answer_relevancy": 0.7847,
+      "context_precision": 0.9235,
+      "context_recall": 0.8193,
+      "composite": 0.8544
+    },
+    {
+      "id": "q231",
+      "question": "H?y ??c t?nh v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 39)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3704,
+      "answer_relevancy": 0.4463,
+      "context_precision": 0.8195,
+      "context_recall": 0.6953,
+      "composite": 0.5829
+    },
+    {
+      "id": "q232",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n h?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 42)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7687,
+      "answer_relevancy": 0.6669,
+      "context_precision": 0.7776,
+      "context_recall": 0.7431,
+      "composite": 0.7391
+    },
+    {
+      "id": "q233",
+      "question": "M? t? ng?n v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 138)",
+      "question_type": "simple",
+      "faithfulness": 0.7142,
+      "answer_relevancy": 0.8995,
+      "context_precision": 0.6269,
+      "context_recall": 0.9093,
+      "composite": 0.7875
+    },
+    {
+      "id": "q234",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 50)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8538,
+      "answer_relevancy": 0.8021,
+      "context_precision": 0.7619,
+      "context_recall": 0.8163,
+      "composite": 0.8085
+    },
+    {
+      "id": "q235",
+      "question": "Gi? s? h?y ??c t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 64)",
+      "question_type": "reasoning",
+      "faithfulness": 0.924,
+      "answer_relevancy": 0.7849,
+      "context_precision": 0.8834,
+      "context_recall": 0.8456,
+      "composite": 0.8595
+    },
+    {
+      "id": "q236",
+      "question": "D?a v?o d? li?u, h?y suy ra Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 139)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8189,
+      "answer_relevancy": 0.6953,
+      "context_precision": 0.6217,
+      "context_recall": 0.6811,
+      "composite": 0.7042
+    },
+    {
+      "id": "q237",
+      "question": "Khi v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 141)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7859,
+      "answer_relevancy": 0.8643,
+      "context_precision": 0.7766,
+      "context_recall": 0.7018,
+      "composite": 0.7821
+    },
+    {
+      "id": "q238",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n h?y suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 105)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8094,
+      "answer_relevancy": 0.7818,
+      "context_precision": 0.783,
+      "context_recall": 0.6976,
+      "composite": 0.768
+    },
+    {
+      "id": "q239",
+      "question": "Ph?n t?ch v? cho bi?t v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 43)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7707,
+      "answer_relevancy": 0.7726,
+      "context_precision": 0.7184,
+      "context_recall": 0.8294,
+      "composite": 0.7728
+    },
+    {
+      "id": "q240",
+      "question": "Tr?nh b?y vui l?ng VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 77)",
+      "question_type": "simple",
+      "faithfulness": 0.8618,
+      "answer_relevancy": 0.6698,
+      "context_precision": 0.6331,
+      "context_recall": 0.8535,
+      "composite": 0.7545
+    },
+    {
+      "id": "q241",
+      "question": "So s?nh xuy?n su?t c?c context v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 111)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8809,
+      "answer_relevancy": 0.847,
+      "context_precision": 0.9172,
+      "context_recall": 0.912,
+      "composite": 0.8893
+    },
+    {
+      "id": "q242",
+      "question": "Cho t?i bi?t Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 2)",
+      "question_type": "simple",
+      "faithfulness": 0.8457,
+      "answer_relevancy": 0.6924,
+      "context_precision": 0.7224,
+      "context_recall": 0.9403,
+      "composite": 0.8002
+    },
+    {
+      "id": "q243",
+      "question": "H?y ??c t?nh h?y t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 130)",
+      "question_type": "reasoning",
+      "faithfulness": 0.798,
+      "answer_relevancy": 0.8285,
+      "context_precision": 0.9283,
+      "context_recall": 0.7429,
+      "composite": 0.8244
+    },
+    {
+      "id": "q244",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 99)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8979,
+      "answer_relevancy": 0.894,
+      "context_precision": 0.8345,
+      "context_recall": 0.8987,
+      "composite": 0.8813
+    },
+    {
+      "id": "q245",
+      "question": "Cho m?nh bi?t vui l?ng Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 148)",
+      "question_type": "simple",
+      "faithfulness": 0.8714,
+      "answer_relevancy": 0.8079,
+      "context_precision": 0.8261,
+      "context_recall": 0.777,
+      "composite": 0.8206
+    },
+    {
+      "id": "q246",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 150)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7906,
+      "answer_relevancy": 0.7041,
+      "context_precision": 0.675,
+      "context_recall": 0.9343,
+      "composite": 0.776
+    },
+    {
+      "id": "q247",
+      "question": "T?ng h?p v? k?t lu?n v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 128)",
+      "question_type": "reasoning",
+      "faithfulness": 0.402,
+      "answer_relevancy": 0.4497,
+      "context_precision": 0.627,
+      "context_recall": 0.9033,
+      "composite": 0.5955
+    },
+    {
+      "id": "q248",
+      "question": "X?c ??nh theo suy lu?n v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 70)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3804,
+      "answer_relevancy": 0.2967,
+      "context_precision": 0.7179,
+      "context_recall": 0.8799,
+      "composite": 0.5687
+    },
+    {
+      "id": "q249",
+      "question": "Vui l?ng n?u vui l?ng Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 6)",
+      "question_type": "simple",
+      "faithfulness": 0.9078,
+      "answer_relevancy": 0.8813,
+      "context_precision": 0.8832,
+      "context_recall": 0.6997,
+      "composite": 0.843
+    },
+    {
+      "id": "q250",
+      "question": "D?a v?o d? li?u, h?y suy ra h?y suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 29)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8027,
+      "answer_relevancy": 0.8529,
+      "context_precision": 0.6831,
+      "context_recall": 0.7833,
+      "composite": 0.7805
+    },
+    {
+      "id": "q251",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 39)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8871,
+      "answer_relevancy": 0.7847,
+      "context_precision": 0.7869,
+      "context_recall": 0.7428,
+      "composite": 0.8004
+    },
+    {
+      "id": "q252",
+      "question": "Cho t?i bi?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 150)",
+      "question_type": "simple",
+      "faithfulness": 0.8173,
+      "answer_relevancy": 0.9005,
+      "context_precision": 0.7287,
+      "context_recall": 0.9341,
+      "composite": 0.8452
+    },
+    {
+      "id": "q253",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 101)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8154,
+      "answer_relevancy": 0.7345,
+      "context_precision": 0.7337,
+      "context_recall": 0.8082,
+      "composite": 0.773
+    },
+    {
+      "id": "q254",
+      "question": "Ph?n t?ch v? cho bi?t h?y ??c t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 82)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9042,
+      "answer_relevancy": 0.8904,
+      "context_precision": 0.6484,
+      "context_recall": 0.725,
+      "composite": 0.792
+    },
+    {
+      "id": "q255",
+      "question": "H?y ph?n t?ch k?t h?p h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 58)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9185,
+      "answer_relevancy": 0.8164,
+      "context_precision": 0.6359,
+      "context_recall": 0.9038,
+      "composite": 0.8186
+    },
+    {
+      "id": "q256",
+      "question": "H?y ph?n t?ch k?t h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 128)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3326,
+      "answer_relevancy": 0.6011,
+      "context_precision": 0.6955,
+      "context_recall": 0.9216,
+      "composite": 0.6377
+    },
+    {
+      "id": "q257",
+      "question": "M? t? ng?n ? VinTech VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 106)",
+      "question_type": "simple",
+      "faithfulness": 0.3404,
+      "answer_relevancy": 0.3697,
+      "context_precision": 0.7224,
+      "context_recall": 0.658,
+      "composite": 0.5226
+    },
+    {
+      "id": "q258",
+      "question": "L?m r? v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 32)",
+      "question_type": "simple",
+      "faithfulness": 0.9486,
+      "answer_relevancy": 0.7625,
+      "context_precision": 0.6099,
+      "context_recall": 0.9292,
+      "composite": 0.8126
+    },
+    {
+      "id": "q259",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 113)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8625,
+      "answer_relevancy": 0.8874,
+      "context_precision": 0.6482,
+      "context_recall": 0.7361,
+      "composite": 0.7835
+    },
+    {
+      "id": "q260",
+      "question": "So s?nh v? suy ra h?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 87)",
+      "question_type": "multi_context",
+      "faithfulness": 0.283,
+      "answer_relevancy": 0.3298,
+      "context_precision": 0.8469,
+      "context_recall": 0.7846,
+      "composite": 0.5611
+    },
+    {
+      "id": "q261",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 81)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3512,
+      "answer_relevancy": 0.3995,
+      "context_precision": 0.8545,
+      "context_recall": 0.8083,
+      "composite": 0.6034
+    },
+    {
+      "id": "q262",
+      "question": "Xem x?t t?nh hu?ng v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 59)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4069,
+      "answer_relevancy": 0.4493,
+      "context_precision": 0.8779,
+      "context_recall": 0.7871,
+      "composite": 0.6303
+    },
+    {
+      "id": "q263",
+      "question": "So s?nh xuy?n su?t c?c context h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 33)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7041,
+      "answer_relevancy": 0.8046,
+      "context_precision": 0.6847,
+      "context_recall": 0.6931,
+      "composite": 0.7216
+    },
+    {
+      "id": "q264",
+      "question": "X?c ??nh gi?p t?i VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 33)",
+      "question_type": "simple",
+      "faithfulness": 0.5057,
+      "answer_relevancy": 0.3035,
+      "context_precision": 0.7458,
+      "context_recall": 0.8493,
+      "composite": 0.6011
+    },
+    {
+      "id": "q265",
+      "question": "Ph?i h?p d? li?u v? h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 62)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8315,
+      "answer_relevancy": 0.8022,
+      "context_precision": 0.9459,
+      "context_recall": 0.8162,
+      "composite": 0.849
+    },
+    {
+      "id": "q266",
+      "question": "Gi?i th?ch ng?n g?n Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 79)",
+      "question_type": "simple",
+      "faithfulness": 0.4387,
+      "answer_relevancy": 0.4232,
+      "context_precision": 0.9434,
+      "context_recall": 0.7261,
+      "composite": 0.6328
+    },
+    {
+      "id": "q267",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 15)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8832,
+      "answer_relevancy": 0.8385,
+      "context_precision": 0.87,
+      "context_recall": 0.8706,
+      "composite": 0.8656
+    },
+    {
+      "id": "q268",
+      "question": "Cho t?i bi?t v? Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 119)",
+      "question_type": "simple",
+      "faithfulness": 0.7111,
+      "answer_relevancy": 0.8138,
+      "context_precision": 0.8847,
+      "context_recall": 0.7025,
+      "composite": 0.778
+    },
+    {
+      "id": "q269",
+      "question": "D?a tr?n d? li?u v? Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 78)",
+      "question_type": "simple",
+      "faithfulness": 0.4349,
+      "answer_relevancy": 0.4613,
+      "context_precision": 0.8211,
+      "context_recall": 0.8934,
+      "composite": 0.6527
+    },
+    {
+      "id": "q270",
+      "question": "??c th?ng tin v? cho bi?t theo b?n Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 71)",
+      "question_type": "simple",
+      "faithfulness": 0.7734,
+      "answer_relevancy": 0.6631,
+      "context_precision": 0.6698,
+      "context_recall": 0.6626,
+      "composite": 0.6922
+    },
+    {
+      "id": "q271",
+      "question": "Cho m?nh bi?t Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 42)",
+      "question_type": "simple",
+      "faithfulness": 0.8288,
+      "answer_relevancy": 0.9467,
+      "context_precision": 0.7901,
+      "context_recall": 0.726,
+      "composite": 0.8229
+    },
+    {
+      "id": "q272",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 14)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7478,
+      "answer_relevancy": 0.7571,
+      "context_precision": 0.8733,
+      "context_recall": 0.9097,
+      "composite": 0.822
+    },
+    {
+      "id": "q273",
+      "question": "H?y ph?n t?ch k?t h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 32)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7311,
+      "answer_relevancy": 0.7604,
+      "context_precision": 0.9113,
+      "context_recall": 0.873,
+      "composite": 0.819
+    },
+    {
+      "id": "q274",
+      "question": "Cho t?i bi?t trong h? th?ng n?y VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 140)",
+      "question_type": "simple",
+      "faithfulness": 0.7967,
+      "answer_relevancy": 0.9421,
+      "context_precision": 0.7737,
+      "context_recall": 0.7993,
+      "composite": 0.8279
+    },
+    {
+      "id": "q275",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 30)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8298,
+      "answer_relevancy": 0.8903,
+      "context_precision": 0.8545,
+      "context_recall": 0.6737,
+      "composite": 0.8121
+    },
+    {
+      "id": "q276",
+      "question": "So s?nh v? suy ra So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 51)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9056,
+      "answer_relevancy": 0.8136,
+      "context_precision": 0.7124,
+      "context_recall": 0.674,
+      "composite": 0.7764
+    },
+    {
+      "id": "q277",
+      "question": "H?y cho bi?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 40)",
+      "question_type": "simple",
+      "faithfulness": 0.7766,
+      "answer_relevancy": 0.8308,
+      "context_precision": 0.7491,
+      "context_recall": 0.8569,
+      "composite": 0.8034
+    },
+    {
+      "id": "q278",
+      "question": "T?ng h?p v? k?t lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 76)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7106,
+      "answer_relevancy": 0.911,
+      "context_precision": 0.7234,
+      "context_recall": 0.9494,
+      "composite": 0.8236
+    },
+    {
+      "id": "q279",
+      "question": "Vui l?ng n?u Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 141)",
+      "question_type": "simple",
+      "faithfulness": 0.945,
+      "answer_relevancy": 0.9344,
+      "context_precision": 0.6263,
+      "context_recall": 0.8413,
+      "composite": 0.8367
+    },
+    {
+      "id": "q280",
+      "question": "X?c ??nh Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 123)",
+      "question_type": "simple",
+      "faithfulness": 0.9003,
+      "answer_relevancy": 0.8538,
+      "context_precision": 0.9335,
+      "context_recall": 0.6928,
+      "composite": 0.8451
+    },
+    {
+      "id": "q281",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 99)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8953,
+      "answer_relevancy": 0.6604,
+      "context_precision": 0.6235,
+      "context_recall": 0.8836,
+      "composite": 0.7657
+    },
+    {
+      "id": "q282",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 93)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7957,
+      "answer_relevancy": 0.8202,
+      "context_precision": 0.8118,
+      "context_recall": 0.8537,
+      "composite": 0.8203
+    },
+    {
+      "id": "q283",
+      "question": "X?c ??nh VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 142)",
+      "question_type": "simple",
+      "faithfulness": 0.793,
+      "answer_relevancy": 0.8789,
+      "context_precision": 0.8009,
+      "context_recall": 0.8088,
+      "composite": 0.8204
+    },
+    {
+      "id": "q284",
+      "question": "X?c ??nh r? xin h?y Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 127)",
+      "question_type": "simple",
+      "faithfulness": 0.8624,
+      "answer_relevancy": 0.7249,
+      "context_precision": 0.6397,
+      "context_recall": 0.8707,
+      "composite": 0.7744
+    },
+    {
+      "id": "q285",
+      "question": "L?m r? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 133)",
+      "question_type": "simple",
+      "faithfulness": 0.7967,
+      "answer_relevancy": 0.8185,
+      "context_precision": 0.6916,
+      "context_recall": 0.7281,
+      "composite": 0.7587
+    },
+    {
+      "id": "q286",
+      "question": "Gi? s? h?y t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 81)",
+      "question_type": "reasoning",
+      "faithfulness": 0.5276,
+      "answer_relevancy": 0.394,
+      "context_precision": 0.9208,
+      "context_recall": 0.7974,
+      "composite": 0.6599
+    },
+    {
+      "id": "q287",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 22)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9247,
+      "answer_relevancy": 0.7835,
+      "context_precision": 0.6307,
+      "context_recall": 0.8546,
+      "composite": 0.7984
+    },
+    {
+      "id": "q288",
+      "question": "Cho m?nh bi?t v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 82)",
+      "question_type": "simple",
+      "faithfulness": 0.7799,
+      "answer_relevancy": 0.7542,
+      "context_precision": 0.6227,
+      "context_recall": 0.8127,
+      "composite": 0.7424
+    },
+    {
+      "id": "q289",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 79)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9128,
+      "answer_relevancy": 0.8635,
+      "context_precision": 0.9246,
+      "context_recall": 0.8413,
+      "composite": 0.8856
+    },
+    {
+      "id": "q290",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i h?y ph?n t?ch Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 54)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8272,
+      "answer_relevancy": 0.6864,
+      "context_precision": 0.6703,
+      "context_recall": 0.6917,
+      "composite": 0.7189
+    },
+    {
+      "id": "q291",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh h?y d? ?o?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 69)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7066,
+      "answer_relevancy": 0.8162,
+      "context_precision": 0.7291,
+      "context_recall": 0.8911,
+      "composite": 0.7857
+    },
+    {
+      "id": "q292",
+      "question": "Trong tr??ng h?p v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 109)",
+      "question_type": "reasoning",
+      "faithfulness": 0.853,
+      "answer_relevancy": 0.6759,
+      "context_precision": 0.7083,
+      "context_recall": 0.9499,
+      "composite": 0.7967
+    },
+    {
+      "id": "q293",
+      "question": "H?y t?ng h?p v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 72)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8314,
+      "answer_relevancy": 0.8807,
+      "context_precision": 0.8882,
+      "context_recall": 0.6721,
+      "composite": 0.8181
+    },
+    {
+      "id": "q294",
+      "question": "Suy ra Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 13)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8606,
+      "answer_relevancy": 0.785,
+      "context_precision": 0.838,
+      "context_recall": 0.7534,
+      "composite": 0.8092
+    },
+    {
+      "id": "q295",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 137)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8951,
+      "answer_relevancy": 0.8419,
+      "context_precision": 0.6637,
+      "context_recall": 0.9399,
+      "composite": 0.8351
+    },
+    {
+      "id": "q296",
+      "question": "Gi? s? v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 122)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3681,
+      "answer_relevancy": 0.4085,
+      "context_precision": 0.6435,
+      "context_recall": 0.6959,
+      "composite": 0.529
+    },
+    {
+      "id": "q297",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 4)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7865,
+      "answer_relevancy": 0.9323,
+      "context_precision": 0.9132,
+      "context_recall": 0.9038,
+      "composite": 0.8839
+    },
+    {
+      "id": "q298",
+      "question": "L?m r? trong h? th?ng n?y VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 69)",
+      "question_type": "simple",
+      "faithfulness": 0.8588,
+      "answer_relevancy": 0.8153,
+      "context_precision": 0.6438,
+      "context_recall": 0.7408,
+      "composite": 0.7647
+    },
+    {
+      "id": "q299",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 19)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8256,
+      "answer_relevancy": 0.7006,
+      "context_precision": 0.9296,
+      "context_recall": 0.6963,
+      "composite": 0.788
+    },
+    {
+      "id": "q300",
+      "question": "X?c ??nh v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 63)",
+      "question_type": "simple",
+      "faithfulness": 0.8802,
+      "answer_relevancy": 0.8315,
+      "context_precision": 0.8949,
+      "context_recall": 0.8191,
+      "composite": 0.8564
+    },
+    {
+      "id": "q301",
+      "question": "T?m t?t v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 128)",
+      "question_type": "simple",
+      "faithfulness": 0.7071,
+      "answer_relevancy": 0.6636,
+      "context_precision": 0.8245,
+      "context_recall": 0.823,
+      "composite": 0.7546
+    },
+    {
+      "id": "q302",
+      "question": "H?y ??c t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 136)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8917,
+      "answer_relevancy": 0.775,
+      "context_precision": 0.8236,
+      "context_recall": 0.7994,
+      "composite": 0.8224
+    },
+    {
+      "id": "q303",
+      "question": "Cho m?nh bi?t VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 26)",
+      "question_type": "simple",
+      "faithfulness": 0.7724,
+      "answer_relevancy": 0.937,
+      "context_precision": 0.769,
+      "context_recall": 0.8914,
+      "composite": 0.8425
+    },
+    {
+      "id": "q304",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n h?y k?t lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 88)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7744,
+      "answer_relevancy": 0.6719,
+      "context_precision": 0.621,
+      "context_recall": 0.7819,
+      "composite": 0.7123
+    },
+    {
+      "id": "q305",
+      "question": "Khi v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 116)",
+      "question_type": "reasoning",
+      "faithfulness": 0.751,
+      "answer_relevancy": 0.832,
+      "context_precision": 0.7094,
+      "context_recall": 0.8655,
+      "composite": 0.7895
+    },
+    {
+      "id": "q306",
+      "question": "Xin cho bi?t v? Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 91)",
+      "question_type": "simple",
+      "faithfulness": 0.9152,
+      "answer_relevancy": 0.9426,
+      "context_precision": 0.6458,
+      "context_recall": 0.7612,
+      "composite": 0.8162
+    },
+    {
+      "id": "q307",
+      "question": "Theo t?i li?u Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 113)",
+      "question_type": "simple",
+      "faithfulness": 0.3018,
+      "answer_relevancy": 0.407,
+      "context_precision": 0.6936,
+      "context_recall": 0.7244,
+      "composite": 0.5317
+    },
+    {
+      "id": "q308",
+      "question": "T?ng h?p v? k?t lu?n h?y ??c t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 68)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8538,
+      "answer_relevancy": 0.7245,
+      "context_precision": 0.9029,
+      "context_recall": 0.6979,
+      "composite": 0.7948
+    },
+    {
+      "id": "q309",
+      "question": "D?a tr?n d? li?u Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 55)",
+      "question_type": "simple",
+      "faithfulness": 0.8444,
+      "answer_relevancy": 0.7438,
+      "context_precision": 0.8671,
+      "context_recall": 0.7995,
+      "composite": 0.8137
+    },
+    {
+      "id": "q310",
+      "question": "??c th?ng tin v? cho bi?t Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 3)",
+      "question_type": "simple",
+      "faithfulness": 0.8247,
+      "answer_relevancy": 0.7426,
+      "context_precision": 0.6081,
+      "context_recall": 0.9336,
+      "composite": 0.7772
+    },
+    {
+      "id": "q311",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 26)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9417,
+      "answer_relevancy": 0.7145,
+      "context_precision": 0.7235,
+      "context_recall": 0.6652,
+      "composite": 0.7612
+    },
+    {
+      "id": "q312",
+      "question": "Vui l?ng n?u v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 125)",
+      "question_type": "simple",
+      "faithfulness": 0.9206,
+      "answer_relevancy": 0.8463,
+      "context_precision": 0.7647,
+      "context_recall": 0.811,
+      "composite": 0.8356
+    },
+    {
+      "id": "q313",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 123)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8077,
+      "answer_relevancy": 0.9147,
+      "context_precision": 0.8546,
+      "context_recall": 0.8792,
+      "composite": 0.8641
+    },
+    {
+      "id": "q314",
+      "question": "X?c ??nh theo suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 104)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3611,
+      "answer_relevancy": 0.5167,
+      "context_precision": 0.6681,
+      "context_recall": 0.816,
+      "composite": 0.5905
+    },
+    {
+      "id": "q315",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 47)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7699,
+      "answer_relevancy": 0.9467,
+      "context_precision": 0.8381,
+      "context_recall": 0.6856,
+      "composite": 0.8101
+    },
+    {
+      "id": "q316",
+      "question": "M? t? ng?n VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 100)",
+      "question_type": "simple",
+      "faithfulness": 0.7985,
+      "answer_relevancy": 0.8885,
+      "context_precision": 0.7187,
+      "context_recall": 0.9317,
+      "composite": 0.8343
+    },
+    {
+      "id": "q317",
+      "question": "H?y ??c t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 145)",
+      "question_type": "reasoning",
+      "faithfulness": 0.2998,
+      "answer_relevancy": 0.4352,
+      "context_precision": 0.775,
+      "context_recall": 0.6636,
+      "composite": 0.5434
+    },
+    {
+      "id": "q318",
+      "question": "N?u v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 63)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8142,
+      "answer_relevancy": 0.8319,
+      "context_precision": 0.7804,
+      "context_recall": 0.7484,
+      "composite": 0.7937
+    },
+    {
+      "id": "q319",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 84)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7406,
+      "answer_relevancy": 0.9472,
+      "context_precision": 0.8588,
+      "context_recall": 0.7398,
+      "composite": 0.8216
+    },
+    {
+      "id": "q320",
+      "question": "T? n?i dung ?? cho xin h?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 38)",
+      "question_type": "simple",
+      "faithfulness": 0.9071,
+      "answer_relevancy": 0.8097,
+      "context_precision": 0.8481,
+      "context_recall": 0.7399,
+      "composite": 0.8262
+    },
+    {
+      "id": "q321",
+      "question": "So s?nh xuy?n su?t c?c context Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 13)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7921,
+      "answer_relevancy": 0.8521,
+      "context_precision": 0.943,
+      "context_recall": 0.8251,
+      "composite": 0.8531
+    },
+    {
+      "id": "q322",
+      "question": "Trong tr??ng h?p h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 94)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8813,
+      "answer_relevancy": 0.8564,
+      "context_precision": 0.6093,
+      "context_recall": 0.7924,
+      "composite": 0.7849
+    },
+    {
+      "id": "q323",
+      "question": "T?m t?t vui l?ng Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 126)",
+      "question_type": "simple",
+      "faithfulness": 0.8957,
+      "answer_relevancy": 0.8828,
+      "context_precision": 0.8022,
+      "context_recall": 0.8664,
+      "composite": 0.8618
+    },
+    {
+      "id": "q324",
+      "question": "Cho m?nh bi?t v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 24)",
+      "question_type": "simple",
+      "faithfulness": 0.3744,
+      "answer_relevancy": 0.3434,
+      "context_precision": 0.8169,
+      "context_recall": 0.9024,
+      "composite": 0.6093
+    },
+    {
+      "id": "q325",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 135)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4752,
+      "answer_relevancy": 0.3573,
+      "context_precision": 0.6066,
+      "context_recall": 0.7441,
+      "composite": 0.5458
+    },
+    {
+      "id": "q326",
+      "question": "T?m t?t v? VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 76)",
+      "question_type": "simple",
+      "faithfulness": 0.3051,
+      "answer_relevancy": 0.4281,
+      "context_precision": 0.9055,
+      "context_recall": 0.8708,
+      "composite": 0.6274
+    },
+    {
+      "id": "q327",
+      "question": "Xin cho bi?t gi?p t?i Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 102)",
+      "question_type": "simple",
+      "faithfulness": 0.4482,
+      "answer_relevancy": 0.4266,
+      "context_precision": 0.7839,
+      "context_recall": 0.7441,
+      "composite": 0.6007
+    },
+    {
+      "id": "q328",
+      "question": "X?c ??nh r? Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 116)",
+      "question_type": "simple",
+      "faithfulness": 0.7886,
+      "answer_relevancy": 0.8816,
+      "context_precision": 0.8523,
+      "context_recall": 0.843,
+      "composite": 0.8414
+    },
+    {
+      "id": "q329",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 73)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8525,
+      "answer_relevancy": 0.7077,
+      "context_precision": 0.6863,
+      "context_recall": 0.8174,
+      "composite": 0.766
+    },
+    {
+      "id": "q330",
+      "question": "T?m t?t trong h? th?ng n?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 121)",
+      "question_type": "simple",
+      "faithfulness": 0.9432,
+      "answer_relevancy": 0.7393,
+      "context_precision": 0.7012,
+      "context_recall": 0.7122,
+      "composite": 0.774
+    },
+    {
+      "id": "q331",
+      "question": "X?c ??nh VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 48)",
+      "question_type": "simple",
+      "faithfulness": 0.7793,
+      "answer_relevancy": 0.7546,
+      "context_precision": 0.9268,
+      "context_recall": 0.8886,
+      "composite": 0.8373
+    },
+    {
+      "id": "q332",
+      "question": "H?y suy lu?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 22)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7305,
+      "answer_relevancy": 0.853,
+      "context_precision": 0.7329,
+      "context_recall": 0.944,
+      "composite": 0.8151
+    },
+    {
+      "id": "q333",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh h?y ph?n t?ch So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 18)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9387,
+      "answer_relevancy": 0.8914,
+      "context_precision": 0.7017,
+      "context_recall": 0.7363,
+      "composite": 0.817
+    },
+    {
+      "id": "q334",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u h?y t?ng h?p So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 25)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7866,
+      "answer_relevancy": 0.7827,
+      "context_precision": 0.6898,
+      "context_recall": 0.7937,
+      "composite": 0.7632
+    },
+    {
+      "id": "q335",
+      "question": "H?y ??c t?nh v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 114)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8346,
+      "answer_relevancy": 0.9299,
+      "context_precision": 0.8437,
+      "context_recall": 0.6912,
+      "composite": 0.8248
+    },
+    {
+      "id": "q336",
+      "question": "D?a tr?n d? li?u VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 146)",
+      "question_type": "simple",
+      "faithfulness": 0.8467,
+      "answer_relevancy": 0.7227,
+      "context_precision": 0.8344,
+      "context_recall": 0.8093,
+      "composite": 0.8033
+    },
+    {
+      "id": "q337",
+      "question": "??c th?ng tin v? cho bi?t v? Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 44)",
+      "question_type": "simple",
+      "faithfulness": 0.7131,
+      "answer_relevancy": 0.774,
+      "context_precision": 0.8511,
+      "context_recall": 0.6802,
+      "composite": 0.7546
+    },
+    {
+      "id": "q338",
+      "question": "T? n?i dung ?? cho Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 87)",
+      "question_type": "simple",
+      "faithfulness": 0.7013,
+      "answer_relevancy": 0.8151,
+      "context_precision": 0.9252,
+      "context_recall": 0.7721,
+      "composite": 0.8034
+    },
+    {
+      "id": "q339",
+      "question": "Gi? s? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 93)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9196,
+      "answer_relevancy": 0.7932,
+      "context_precision": 0.6698,
+      "context_recall": 0.9392,
+      "composite": 0.8305
+    },
+    {
+      "id": "q340",
+      "question": "H?y ph?n t?ch k?t h?p h?y ph?n t?ch So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 107)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8615,
+      "answer_relevancy": 0.9224,
+      "context_precision": 0.6313,
+      "context_recall": 0.8222,
+      "composite": 0.8094
+    },
+    {
+      "id": "q341",
+      "question": "L?m r? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 110)",
+      "question_type": "simple",
+      "faithfulness": 0.8808,
+      "answer_relevancy": 0.931,
+      "context_precision": 0.9196,
+      "context_recall": 0.7025,
+      "composite": 0.8585
+    },
+    {
+      "id": "q342",
+      "question": "??i chi?u c?c ?o?n li?n quan ?? n?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 43)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7439,
+      "answer_relevancy": 0.9259,
+      "context_precision": 0.949,
+      "context_recall": 0.7691,
+      "composite": 0.847
+    },
+    {
+      "id": "q343",
+      "question": "Trong tr??ng h?p v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 77)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4394,
+      "answer_relevancy": 0.4057,
+      "context_precision": 0.9241,
+      "context_recall": 0.913,
+      "composite": 0.6706
+    },
+    {
+      "id": "q344",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh h?y d? ?o?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 89)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9457,
+      "answer_relevancy": 0.7354,
+      "context_precision": 0.9462,
+      "context_recall": 0.813,
+      "composite": 0.8601
+    },
+    {
+      "id": "q345",
+      "question": "H?y ??c t?nh v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 15)",
+      "question_type": "reasoning",
+      "faithfulness": 0.326,
+      "answer_relevancy": 0.4868,
+      "context_precision": 0.7638,
+      "context_recall": 0.7078,
+      "composite": 0.5711
+    },
+    {
+      "id": "q346",
+      "question": "H?y ph?n t?ch k?t h?p v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 36)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7643,
+      "answer_relevancy": 0.7059,
+      "context_precision": 0.8578,
+      "context_recall": 0.8872,
+      "composite": 0.8038
+    },
+    {
+      "id": "q347",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh h?y li?n k?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 104)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8893,
+      "answer_relevancy": 0.7026,
+      "context_precision": 0.8997,
+      "context_recall": 0.9191,
+      "composite": 0.8527
+    },
+    {
+      "id": "q348",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 147)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3291,
+      "answer_relevancy": 0.3207,
+      "context_precision": 0.8342,
+      "context_recall": 0.7054,
+      "composite": 0.5474
+    },
+    {
+      "id": "q349",
+      "question": "H?y ??i chi?u v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 84)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7652,
+      "answer_relevancy": 0.7207,
+      "context_precision": 0.8638,
+      "context_recall": 0.9362,
+      "composite": 0.8215
+    },
+    {
+      "id": "q350",
+      "question": "Cho t?i bi?t Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 108)",
+      "question_type": "simple",
+      "faithfulness": 0.2955,
+      "answer_relevancy": 0.3215,
+      "context_precision": 0.8288,
+      "context_recall": 0.8578,
+      "composite": 0.5759
+    },
+    {
+      "id": "q351",
+      "question": "Cho m?nh bi?t trong h? th?ng n?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 147)",
+      "question_type": "simple",
+      "faithfulness": 0.8014,
+      "answer_relevancy": 0.8008,
+      "context_precision": 0.9133,
+      "context_recall": 0.8611,
+      "composite": 0.8441
+    },
+    {
+      "id": "q352",
+      "question": "Gi? s? h?y ??c t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 6)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7294,
+      "answer_relevancy": 0.9248,
+      "context_precision": 0.7033,
+      "context_recall": 0.8344,
+      "composite": 0.798
+    },
+    {
+      "id": "q353",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 94)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7334,
+      "answer_relevancy": 0.696,
+      "context_precision": 0.8617,
+      "context_recall": 0.8317,
+      "composite": 0.7807
+    },
+    {
+      "id": "q354",
+      "question": "X?c ??nh theo suy lu?n h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 131)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8373,
+      "answer_relevancy": 0.7912,
+      "context_precision": 0.7881,
+      "context_recall": 0.8492,
+      "composite": 0.8165
+    },
+    {
+      "id": "q355",
+      "question": "Xem x?t t?nh hu?ng v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 58)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7619,
+      "answer_relevancy": 0.8764,
+      "context_precision": 0.9056,
+      "context_recall": 0.6746,
+      "composite": 0.8046
+    },
+    {
+      "id": "q356",
+      "question": "H?y suy lu?n h?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 5)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8759,
+      "answer_relevancy": 0.6734,
+      "context_precision": 0.7975,
+      "context_recall": 0.6685,
+      "composite": 0.7538
+    },
+    {
+      "id": "q357",
+      "question": "H?y suy lu?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 142)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8264,
+      "answer_relevancy": 0.8218,
+      "context_precision": 0.6524,
+      "context_recall": 0.7484,
+      "composite": 0.7623
+    },
+    {
+      "id": "q358",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 16)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7291,
+      "answer_relevancy": 0.7116,
+      "context_precision": 0.8041,
+      "context_recall": 0.6773,
+      "composite": 0.7305
+    },
+    {
+      "id": "q359",
+      "question": "H?y cho bi?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 90)",
+      "question_type": "simple",
+      "faithfulness": 0.3958,
+      "answer_relevancy": 0.5047,
+      "context_precision": 0.7796,
+      "context_recall": 0.787,
+      "composite": 0.6168
+    },
+    {
+      "id": "q360",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 47)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8808,
+      "answer_relevancy": 0.7688,
+      "context_precision": 0.8858,
+      "context_recall": 0.8737,
+      "composite": 0.8523
+    },
+    {
+      "id": "q361",
+      "question": "Ph?n t?ch v? cho bi?t Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 45)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7113,
+      "answer_relevancy": 0.7534,
+      "context_precision": 0.6223,
+      "context_recall": 0.9482,
+      "composite": 0.7588
+    },
+    {
+      "id": "q362",
+      "question": "H?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 82)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7173,
+      "answer_relevancy": 0.9301,
+      "context_precision": 0.6111,
+      "context_recall": 0.7727,
+      "composite": 0.7578
+    },
+    {
+      "id": "q363",
+      "question": "H?y suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 66)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8915,
+      "answer_relevancy": 0.9435,
+      "context_precision": 0.8261,
+      "context_recall": 0.7761,
+      "composite": 0.8593
+    },
+    {
+      "id": "q364",
+      "question": "Ph?i h?p d? li?u v? h?y li?n k?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 133)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7956,
+      "answer_relevancy": 0.9109,
+      "context_precision": 0.9174,
+      "context_recall": 0.7627,
+      "composite": 0.8466
+    },
+    {
+      "id": "q365",
+      "question": "D?a tr?n d? li?u xin h?y VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 66)",
+      "question_type": "simple",
+      "faithfulness": 0.3991,
+      "answer_relevancy": 0.4535,
+      "context_precision": 0.8287,
+      "context_recall": 0.7543,
+      "composite": 0.6089
+    },
+    {
+      "id": "q366",
+      "question": "Gi? s? h?y t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 134)",
+      "question_type": "reasoning",
+      "faithfulness": 0.882,
+      "answer_relevancy": 0.7168,
+      "context_precision": 0.6012,
+      "context_recall": 0.6568,
+      "composite": 0.7142
+    },
+    {
+      "id": "q367",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 2)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8684,
+      "answer_relevancy": 0.8133,
+      "context_precision": 0.7862,
+      "context_recall": 0.897,
+      "composite": 0.8412
+    },
+    {
+      "id": "q368",
+      "question": "H?y ??i chi?u v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 57)",
+      "question_type": "multi_context",
+      "faithfulness": 0.427,
+      "answer_relevancy": 0.3852,
+      "context_precision": 0.9281,
+      "context_recall": 0.8675,
+      "composite": 0.6519
+    },
+    {
+      "id": "q369",
+      "question": "Suy ra v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 57)",
+      "question_type": "reasoning",
+      "faithfulness": 0.2764,
+      "answer_relevancy": 0.5302,
+      "context_precision": 0.6055,
+      "context_recall": 0.7118,
+      "composite": 0.531
+    },
+    {
+      "id": "q370",
+      "question": "D?a v?o d? li?u, h?y suy ra Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 18)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8758,
+      "answer_relevancy": 0.6646,
+      "context_precision": 0.8592,
+      "context_recall": 0.7707,
+      "composite": 0.7926
+    },
+    {
+      "id": "q371",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 60)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7543,
+      "answer_relevancy": 0.9091,
+      "context_precision": 0.6198,
+      "context_recall": 0.8012,
+      "composite": 0.7711
+    },
+    {
+      "id": "q372",
+      "question": "T? nhi?u ngu?n d? li?u, h?y x?c ??nh v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 42)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9039,
+      "answer_relevancy": 0.8695,
+      "context_precision": 0.7116,
+      "context_recall": 0.8294,
+      "composite": 0.8286
+    },
+    {
+      "id": "q373",
+      "question": "N?u Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 9)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7802,
+      "answer_relevancy": 0.7405,
+      "context_precision": 0.6501,
+      "context_recall": 0.8481,
+      "composite": 0.7547
+    },
+    {
+      "id": "q374",
+      "question": "T?ng h?p v? k?t lu?n v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 110)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7751,
+      "answer_relevancy": 0.6683,
+      "context_precision": 0.932,
+      "context_recall": 0.9139,
+      "composite": 0.8223
+    },
+    {
+      "id": "q375",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n h?y suy lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 4)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8565,
+      "answer_relevancy": 0.7782,
+      "context_precision": 0.7735,
+      "context_recall": 0.9417,
+      "composite": 0.8375
+    },
+    {
+      "id": "q376",
+      "question": "Ph?i h?p d? li?u v? v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 90)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3584,
+      "answer_relevancy": 0.5548,
+      "context_precision": 0.7116,
+      "context_recall": 0.7749,
+      "composite": 0.5999
+    },
+    {
+      "id": "q377",
+      "question": "Theo t?i li?u v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 64)",
+      "question_type": "simple",
+      "faithfulness": 0.8184,
+      "answer_relevancy": 0.9048,
+      "context_precision": 0.7053,
+      "context_recall": 0.8623,
+      "composite": 0.8227
+    },
+    {
+      "id": "q378",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 40)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3463,
+      "answer_relevancy": 0.3774,
+      "context_precision": 0.9387,
+      "context_recall": 0.8172,
+      "composite": 0.6199
+    },
+    {
+      "id": "q379",
+      "question": "So s?nh xuy?n su?t c?c context Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 106)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8617,
+      "answer_relevancy": 0.9267,
+      "context_precision": 0.8965,
+      "context_recall": 0.6777,
+      "composite": 0.8406
+    },
+    {
+      "id": "q380",
+      "question": "D?a tr?n c?c m?u th?ng tin li?n quan, h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 20)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7476,
+      "answer_relevancy": 0.7305,
+      "context_precision": 0.8358,
+      "context_recall": 0.8309,
+      "composite": 0.7862
+    },
+    {
+      "id": "q381",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 120)",
+      "question_type": "multi_context",
+      "faithfulness": 0.747,
+      "answer_relevancy": 0.8785,
+      "context_precision": 0.8535,
+      "context_recall": 0.8177,
+      "composite": 0.8242
+    },
+    {
+      "id": "q382",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 41)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9174,
+      "answer_relevancy": 0.7499,
+      "context_precision": 0.935,
+      "context_recall": 0.6546,
+      "composite": 0.8142
+    },
+    {
+      "id": "q383",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 129)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9405,
+      "answer_relevancy": 0.6852,
+      "context_precision": 0.9499,
+      "context_recall": 0.7937,
+      "composite": 0.8423
+    },
+    {
+      "id": "q384",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh h?y d? ?o?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 71)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8511,
+      "answer_relevancy": 0.7114,
+      "context_precision": 0.9203,
+      "context_recall": 0.8156,
+      "composite": 0.8246
+    },
+    {
+      "id": "q385",
+      "question": "Xem x?t t?nh hu?ng v? Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 37)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7952,
+      "answer_relevancy": 0.8101,
+      "context_precision": 0.7257,
+      "context_recall": 0.7285,
+      "composite": 0.7649
+    },
+    {
+      "id": "q386",
+      "question": "L?m r? vui l?ng Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 101)",
+      "question_type": "simple",
+      "faithfulness": 0.8243,
+      "answer_relevancy": 0.6796,
+      "context_precision": 0.9435,
+      "context_recall": 0.7908,
+      "composite": 0.8096
+    },
+    {
+      "id": "q387",
+      "question": "So s?nh v? suy ra v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 44)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9286,
+      "answer_relevancy": 0.7612,
+      "context_precision": 0.7449,
+      "context_recall": 0.8188,
+      "composite": 0.8134
+    },
+    {
+      "id": "q388",
+      "question": "So s?nh v? suy ra h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 78)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7365,
+      "answer_relevancy": 0.7282,
+      "context_precision": 0.9272,
+      "context_recall": 0.8237,
+      "composite": 0.8039
+    },
+    {
+      "id": "q389",
+      "question": "H?y t?ng h?p h?y ph?n t?ch So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 80)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7381,
+      "answer_relevancy": 0.749,
+      "context_precision": 0.7329,
+      "context_recall": 0.9,
+      "composite": 0.78
+    },
+    {
+      "id": "q390",
+      "question": "Xem x?t ??ng th?i c?c d? li?u v? cho bi?t Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 69)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8637,
+      "answer_relevancy": 0.8555,
+      "context_precision": 0.6901,
+      "context_recall": 0.8965,
+      "composite": 0.8264
+    },
+    {
+      "id": "q391",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 52)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4441,
+      "answer_relevancy": 0.4357,
+      "context_precision": 0.6589,
+      "context_recall": 0.8885,
+      "composite": 0.6068
+    },
+    {
+      "id": "q392",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 126)",
+      "question_type": "reasoning",
+      "faithfulness": 0.5148,
+      "answer_relevancy": 0.5555,
+      "context_precision": 0.8246,
+      "context_recall": 0.6676,
+      "composite": 0.6406
+    },
+    {
+      "id": "q393",
+      "question": "H?y suy lu?n v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 117)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8671,
+      "answer_relevancy": 0.8793,
+      "context_precision": 0.7443,
+      "context_recall": 0.9028,
+      "composite": 0.8484
+    },
+    {
+      "id": "q394",
+      "question": "T?m t?t vui l?ng Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 1)",
+      "question_type": "simple",
+      "faithfulness": 0.8768,
+      "answer_relevancy": 0.6527,
+      "context_precision": 0.777,
+      "context_recall": 0.762,
+      "composite": 0.7671
+    },
+    {
+      "id": "q395",
+      "question": "H?y ph?n t?ch k?t h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 105)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4034,
+      "answer_relevancy": 0.337,
+      "context_precision": 0.7691,
+      "context_recall": 0.7964,
+      "composite": 0.5765
+    },
+    {
+      "id": "q396",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 63)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8324,
+      "answer_relevancy": 0.7324,
+      "context_precision": 0.9421,
+      "context_recall": 0.6551,
+      "composite": 0.7905
+    },
+    {
+      "id": "q397",
+      "question": "Xin cho bi?t VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 23)",
+      "question_type": "simple",
+      "faithfulness": 0.2993,
+      "answer_relevancy": 0.4081,
+      "context_precision": 0.9184,
+      "context_recall": 0.6821,
+      "composite": 0.577
+    },
+    {
+      "id": "q398",
+      "question": "D?a tr?n d? li?u ? VinTech Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 131)",
+      "question_type": "simple",
+      "faithfulness": 0.8316,
+      "answer_relevancy": 0.8946,
+      "context_precision": 0.6936,
+      "context_recall": 0.7691,
+      "composite": 0.7972
+    },
+    {
+      "id": "q399",
+      "question": "??c th?ng tin v? cho bi?t gi?p t?i Rate limit của API VinTech cho gói Basic là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 98)",
+      "question_type": "simple",
+      "faithfulness": 0.8015,
+      "answer_relevancy": 0.8195,
+      "context_precision": 0.9466,
+      "context_recall": 0.7178,
+      "composite": 0.8213
+    },
+    {
+      "id": "q400",
+      "question": "Suy ra h?y k?t lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 146)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3774,
+      "answer_relevancy": 0.4787,
+      "context_precision": 0.9004,
+      "context_recall": 0.8779,
+      "composite": 0.6586
+    },
+    {
+      "id": "q401",
+      "question": "Khi VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 48)",
+      "question_type": "reasoning",
+      "faithfulness": 0.714,
+      "answer_relevancy": 0.6528,
+      "context_precision": 0.66,
+      "context_recall": 0.8,
+      "composite": 0.7067
+    },
+    {
+      "id": "q402",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 118)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8961,
+      "answer_relevancy": 0.8198,
+      "context_precision": 0.9003,
+      "context_recall": 0.6786,
+      "composite": 0.8237
+    },
+    {
+      "id": "q403",
+      "question": "Xem x?t t?nh hu?ng VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 112)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7106,
+      "answer_relevancy": 0.7134,
+      "context_precision": 0.9038,
+      "context_recall": 0.9163,
+      "composite": 0.811
+    },
+    {
+      "id": "q404",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i h?y li?n k?t So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 11)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7116,
+      "answer_relevancy": 0.6723,
+      "context_precision": 0.924,
+      "context_recall": 0.9198,
+      "composite": 0.8069
+    },
+    {
+      "id": "q405",
+      "question": "Ph?n t?ch v? cho bi?t v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 74)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7082,
+      "answer_relevancy": 0.9286,
+      "context_precision": 0.7101,
+      "context_recall": 0.9384,
+      "composite": 0.8213
+    },
+    {
+      "id": "q406",
+      "question": "N?u gi? nguy?n xu h??ng hi?n t?i, h?y d? ?o?n h?y suy lu?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 11)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3305,
+      "answer_relevancy": 0.5618,
+      "context_precision": 0.7394,
+      "context_recall": 0.6731,
+      "composite": 0.5762
+    },
+    {
+      "id": "q407",
+      "question": "K?t h?p c?c th?ng tin sau, h?y cho bi?t h?y ??i chi?u So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 103)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4756,
+      "answer_relevancy": 0.5672,
+      "context_precision": 0.7161,
+      "context_recall": 0.8767,
+      "composite": 0.6589
+    },
+    {
+      "id": "q408",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh h?y so s?nh So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 74)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8252,
+      "answer_relevancy": 0.9423,
+      "context_precision": 0.6188,
+      "context_recall": 0.7811,
+      "composite": 0.7919
+    },
+    {
+      "id": "q409",
+      "question": "Ph?n t?ch v? cho bi?t h?y ??c t?nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 27)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7851,
+      "answer_relevancy": 0.8807,
+      "context_precision": 0.9342,
+      "context_recall": 0.769,
+      "composite": 0.8423
+    },
+    {
+      "id": "q410",
+      "question": "T? d? ki?n ?? cho, h?y t?nh to?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 73)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7074,
+      "answer_relevancy": 0.732,
+      "context_precision": 0.9474,
+      "context_recall": 0.7972,
+      "composite": 0.796
+    },
+    {
+      "id": "q411",
+      "question": "T? c?c d? ki?n ???c cung c?p, h?y t?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 6)",
+      "question_type": "multi_context",
+      "faithfulness": 0.4542,
+      "answer_relevancy": 0.4985,
+      "context_precision": 0.8379,
+      "context_recall": 0.8482,
+      "composite": 0.6597
+    },
+    {
+      "id": "q412",
+      "question": "Tr?nh b?y VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 56)",
+      "question_type": "simple",
+      "faithfulness": 0.8783,
+      "answer_relevancy": 0.6746,
+      "context_precision": 0.654,
+      "context_recall": 0.8635,
+      "composite": 0.7676
+    },
+    {
+      "id": "q413",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 148)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8849,
+      "answer_relevancy": 0.745,
+      "context_precision": 0.6373,
+      "context_recall": 0.6516,
+      "composite": 0.7297
+    },
+    {
+      "id": "q414",
+      "question": "Cho t?i bi?t vui l?ng Doanh thu của VinTech năm 2023 là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 136)",
+      "question_type": "simple",
+      "faithfulness": 0.79,
+      "answer_relevancy": 0.7309,
+      "context_precision": 0.6464,
+      "context_recall": 0.7062,
+      "composite": 0.7184
+    },
+    {
+      "id": "q415",
+      "question": "Suy ra v? Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 148)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4021,
+      "answer_relevancy": 0.3841,
+      "context_precision": 0.6092,
+      "context_recall": 0.7562,
+      "composite": 0.5379
+    },
+    {
+      "id": "q416",
+      "question": "L?m r? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 92)",
+      "question_type": "simple",
+      "faithfulness": 0.7963,
+      "answer_relevancy": 0.7376,
+      "context_precision": 0.7357,
+      "context_recall": 0.6754,
+      "composite": 0.7363
+    },
+    {
+      "id": "q417",
+      "question": "Theo t?i li?u gi?p t?i Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 134)",
+      "question_type": "simple",
+      "faithfulness": 0.9263,
+      "answer_relevancy": 0.9435,
+      "context_precision": 0.8002,
+      "context_recall": 0.7009,
+      "composite": 0.8427
+    },
+    {
+      "id": "q418",
+      "question": "X?c ??nh v? VinTech có bao nhiêu nhân viên ng?n g?n theo d? li?u cung c?p? (simple 60)",
+      "question_type": "simple",
+      "faithfulness": 0.7347,
+      "answer_relevancy": 0.7403,
+      "context_precision": 0.7726,
+      "context_recall": 0.669,
+      "composite": 0.7292
+    },
+    {
+      "id": "q419",
+      "question": "D?a tr?n d? li?u xin h?y Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 15)",
+      "question_type": "simple",
+      "faithfulness": 0.8053,
+      "answer_relevancy": 0.7953,
+      "context_precision": 0.6269,
+      "context_recall": 0.7255,
+      "composite": 0.7382
+    },
+    {
+      "id": "q420",
+      "question": "Ph?n t?ch v? cho bi?t v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 20)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8563,
+      "answer_relevancy": 0.8281,
+      "context_precision": 0.6684,
+      "context_recall": 0.6821,
+      "composite": 0.7587
+    },
+    {
+      "id": "q421",
+      "question": "Khi h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 125)",
+      "question_type": "reasoning",
+      "faithfulness": 0.9372,
+      "answer_relevancy": 0.7497,
+      "context_precision": 0.8171,
+      "context_recall": 0.8912,
+      "composite": 0.8488
+    },
+    {
+      "id": "q422",
+      "question": "Ph?i h?p d? li?u v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 48)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3105,
+      "answer_relevancy": 0.6121,
+      "context_precision": 0.9008,
+      "context_recall": 0.9423,
+      "composite": 0.6914
+    },
+    {
+      "id": "q423",
+      "question": "T? c?c ngu?n d? li?u sau, h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 132)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7502,
+      "answer_relevancy": 0.7443,
+      "context_precision": 0.9376,
+      "context_recall": 0.9406,
+      "composite": 0.8432
+    },
+    {
+      "id": "q424",
+      "question": "Xem x?t t?nh hu?ng h?y ??c t?nh Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 111)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8737,
+      "answer_relevancy": 0.7973,
+      "context_precision": 0.8016,
+      "context_recall": 0.7227,
+      "composite": 0.7988
+    },
+    {
+      "id": "q425",
+      "question": "H?y ??i chi?u Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 29)",
+      "question_type": "multi_context",
+      "faithfulness": 0.9041,
+      "answer_relevancy": 0.7679,
+      "context_precision": 0.6399,
+      "context_recall": 0.8192,
+      "composite": 0.7828
+    },
+    {
+      "id": "q426",
+      "question": "Ph?i h?p d? li?u v? v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 141)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8364,
+      "answer_relevancy": 0.8545,
+      "context_precision": 0.7925,
+      "context_recall": 0.9359,
+      "composite": 0.8548
+    },
+    {
+      "id": "q427",
+      "question": "K?t n?i c?c th?ng tin d??i ??y ?? tr? l?i Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 130)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8771,
+      "answer_relevancy": 0.7815,
+      "context_precision": 0.702,
+      "context_recall": 0.8579,
+      "composite": 0.8046
+    },
+    {
+      "id": "q428",
+      "question": "D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh h?y so s?nh Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 96)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8989,
+      "answer_relevancy": 0.7727,
+      "context_precision": 0.7748,
+      "context_recall": 0.84,
+      "composite": 0.8216
+    },
+    {
+      "id": "q429",
+      "question": "T?m t?t v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 36)",
+      "question_type": "simple",
+      "faithfulness": 0.8647,
+      "answer_relevancy": 0.8646,
+      "context_precision": 0.8762,
+      "context_recall": 0.6722,
+      "composite": 0.8194
+    },
+    {
+      "id": "q430",
+      "question": "D?a tr?n d? li?u v? Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào trong ng? c?nh t?i li?u ?? cho? (simple 143)",
+      "question_type": "simple",
+      "faithfulness": 0.8198,
+      "answer_relevancy": 0.7702,
+      "context_precision": 0.7773,
+      "context_recall": 0.9261,
+      "composite": 0.8234
+    },
+    {
+      "id": "q431",
+      "question": "T?ng h?p v? k?t lu?n Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 19)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8359,
+      "answer_relevancy": 0.8872,
+      "context_precision": 0.7258,
+      "context_recall": 0.9187,
+      "composite": 0.8419
+    },
+    {
+      "id": "q432",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh h?y x?c ??nh VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không n?u c?c th?ng s? kh?ng ??i? (reasoning 55)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8595,
+      "answer_relevancy": 0.6755,
+      "context_precision": 0.8691,
+      "context_recall": 0.8473,
+      "composite": 0.8129
+    },
+    {
+      "id": "q433",
+      "question": "T?m t?t VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 99)",
+      "question_type": "simple",
+      "faithfulness": 0.8617,
+      "answer_relevancy": 0.6633,
+      "context_precision": 0.9443,
+      "context_recall": 0.8532,
+      "composite": 0.8306
+    },
+    {
+      "id": "q434",
+      "question": "Ph?i h?p d? li?u v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 38)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8882,
+      "answer_relevancy": 0.9397,
+      "context_precision": 0.7507,
+      "context_recall": 0.6532,
+      "composite": 0.8079
+    },
+    {
+      "id": "q435",
+      "question": "X?c ??nh r? ? VinTech Doanh thu của VinTech năm 2023 là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 13)",
+      "question_type": "simple",
+      "faithfulness": 0.8277,
+      "answer_relevancy": 0.8056,
+      "context_precision": 0.8032,
+      "context_recall": 0.8226,
+      "composite": 0.8148
+    },
+    {
+      "id": "q436",
+      "question": "D?a tr?n d? li?u v? Rate limit của API VinTech cho gói Basic là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 115)",
+      "question_type": "simple",
+      "faithfulness": 0.7978,
+      "answer_relevancy": 0.8817,
+      "context_precision": 0.806,
+      "context_recall": 0.8001,
+      "composite": 0.8214
+    },
+    {
+      "id": "q437",
+      "question": "Tr?nh b?y VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu trong ng? c?nh t?i li?u ?? cho? (simple 117)",
+      "question_type": "simple",
+      "faithfulness": 0.4111,
+      "answer_relevancy": 0.3015,
+      "context_precision": 0.7456,
+      "context_recall": 0.9385,
+      "composite": 0.5992
+    },
+    {
+      "id": "q438",
+      "question": "T?ng h?p t? c?c context, h?y tr? l?i h?y t?ng h?p Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 108)",
+      "question_type": "multi_context",
+      "faithfulness": 0.778,
+      "answer_relevancy": 0.7866,
+      "context_precision": 0.6724,
+      "context_recall": 0.7949,
+      "composite": 0.758
+    },
+    {
+      "id": "q439",
+      "question": "Ph?i h?p d? li?u v? v? Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu t? ?t nh?t hai ?o?n d? li?u? (multi_context 121)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8095,
+      "answer_relevancy": 0.859,
+      "context_precision": 0.7116,
+      "context_recall": 0.7401,
+      "composite": 0.7801
+    },
+    {
+      "id": "q440",
+      "question": "D?a tr?n c?c con s? sau, h?y x?c ??nh v? VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 7)",
+      "question_type": "reasoning",
+      "faithfulness": 0.4337,
+      "answer_relevancy": 0.4281,
+      "context_precision": 0.8268,
+      "context_recall": 0.8531,
+      "composite": 0.6354
+    },
+    {
+      "id": "q441",
+      "question": "Xem x?t t?nh hu?ng Nếu VinCloud downtime 12 giờ trong năm, khách hàng được bồi thường bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 30)",
+      "question_type": "reasoning",
+      "faithfulness": 0.7436,
+      "answer_relevancy": 0.698,
+      "context_precision": 0.7959,
+      "context_recall": 0.9375,
+      "composite": 0.7938
+    },
+    {
+      "id": "q442",
+      "question": "T? c?c th?ng tin ?? cho, h?y t?nh Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu trong b?i c?nh hi?n t?i? (reasoning 86)",
+      "question_type": "reasoning",
+      "faithfulness": 0.388,
+      "answer_relevancy": 0.3239,
+      "context_precision": 0.8242,
+      "context_recall": 0.7796,
+      "composite": 0.5789
+    },
+    {
+      "id": "q443",
+      "question": "So s?nh v? suy ra Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 119)",
+      "question_type": "multi_context",
+      "faithfulness": 0.8481,
+      "answer_relevancy": 0.7667,
+      "context_precision": 0.8467,
+      "context_recall": 0.7117,
+      "composite": 0.7933
+    },
+    {
+      "id": "q444",
+      "question": "Gi?i th?ch ng?n g?n xin h?y VinTech có bao nhiêu nhân viên trong ng? c?nh t?i li?u ?? cho? (simple 103)",
+      "question_type": "simple",
+      "faithfulness": 0.3589,
+      "answer_relevancy": 0.3593,
+      "context_precision": 0.6356,
+      "context_recall": 0.9116,
+      "composite": 0.5663
+    },
+    {
+      "id": "q445",
+      "question": "D?a tr?n d? li?u v? VinCloud có bao nhiêu gói dịch vụ và giá mỗi gói là bao nhiêu ng?n g?n theo d? li?u cung c?p? (simple 114)",
+      "question_type": "simple",
+      "faithfulness": 0.7656,
+      "answer_relevancy": 0.9088,
+      "context_precision": 0.7847,
+      "context_recall": 0.8417,
+      "composite": 0.8252
+    },
+    {
+      "id": "q446",
+      "question": "X?c ??nh theo suy lu?n h?y d? ?o?n VinTech có tuân thủ quy định bảo vệ dữ liệu cá nhân của Việt Nam không trong b?i c?nh hi?n t?i? (reasoning 91)",
+      "question_type": "reasoning",
+      "faithfulness": 0.8528,
+      "answer_relevancy": 0.8261,
+      "context_precision": 0.7218,
+      "context_recall": 0.9037,
+      "composite": 0.8261
+    },
+    {
+      "id": "q447",
+      "question": "So s?nh xuy?n su?t c?c context v? So sánh số nhân viên của VinTech và tỷ lệ nhân viên kỹ thuật với doanh thu mảng kỹ thuật (VinCloud + VinAI) t? ?t nh?t hai ?o?n d? li?u? (multi_context 140)",
+      "question_type": "multi_context",
+      "faithfulness": 0.3073,
+      "answer_relevancy": 0.3752,
+      "context_precision": 0.7041,
+      "context_recall": 0.8343,
+      "composite": 0.5552
+    },
+    {
+      "id": "q448",
+      "question": "Tr?nh b?y Chính sách hoàn tiền trong 7 ngày đầu của VinTech như thế nào ng?n g?n theo d? li?u cung c?p? (simple 20)",
+      "question_type": "simple",
+      "faithfulness": 0.7763,
+      "answer_relevancy": 0.7049,
+      "context_precision": 0.8427,
+      "context_recall": 0.8032,
+      "composite": 0.7818
+    },
+    {
+      "id": "q449",
+      "question": "So s?nh xuy?n su?t c?c context Mảng nào đóng góp nhiều nhất vào doanh thu VinTech và chi phí cơ bản của mảng đó là bao nhiêu khi k?t h?p nhi?u th?ng tin li?n quan? (multi_context 147)",
+      "question_type": "multi_context",
+      "faithfulness": 0.7345,
+      "answer_relevancy": 0.7651,
+      "context_precision": 0.665,
+      "context_recall": 0.8407,
+      "composite": 0.7513
+    },
+    {
+      "id": "q450",
+      "question": "Khi h?y d? ?o?n Nếu doanh thu VinTech tăng trưởng cùng tốc độ năm 2023, doanh thu 2024 dự kiến là bao nhiêu n?u c?c th?ng s? kh?ng ??i? (reasoning 46)",
+      "question_type": "reasoning",
+      "faithfulness": 0.3397,
+      "answer_relevancy": 0.5085,
+      "context_precision": 0.7942,
+      "context_recall": 0.7969,
+      "composite": 0.6098
+    }
+  ]
+}

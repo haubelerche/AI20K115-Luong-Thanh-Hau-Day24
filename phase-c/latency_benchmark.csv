@@ -1,0 +1,6 @@
+component,p50_ms,p95_ms,p99_ms,mean_ms,budget_ms,pass
+pii_redaction,0.013,0.021,0.021,0.014,10,True
+injection_check,0.014,0.025,0.025,0.015,15,True
+topic_validator,0.013,0.016,0.016,0.013,5,True
+safety_classifier,0.021,0.07,0.07,0.025,30,True
+hallucination_nli,0.01,0.019,0.019,0.011,20,True

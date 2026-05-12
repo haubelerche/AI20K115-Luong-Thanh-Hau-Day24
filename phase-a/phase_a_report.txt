@@ -1,0 +1,54 @@
+============================================================
+PHASE A: RAGAS FAILURE ANALYSIS REPORT
+============================================================
+
+📊 AGGREGATE SCORES:
+  ❌ faithfulness              0.7416  [FAIL]
+  ⚠️  answer_relevancy          0.7327  [WARN]
+  ✅ context_precision         0.7776  [PASS]
+  ✅ context_recall            0.7959  [PASS]
+
+🔴 BOTTOM QUESTIONS (lowest composite score):
+   1. [q117] D?a v?o c? hai ?o?n th?ng tin, h?y x?c ??nh h?y t? score=0.520
+   2. [q257] M? t? ng?n ? VinTech VinCloud có bao nhiêu gói dịc score=0.523
+   3. [q119] Gi?i th?ch ng?n g?n v? Chính sách hoàn tiền trong  score=0.523
+   4. [q296] Gi? s? v? Nếu VinCloud downtime 12 giờ trong năm,  score=0.529
+   5. [q369] Suy ra v? Nếu VinCloud downtime 12 giờ trong năm,  score=0.531
+   6. [q307] Theo t?i li?u Doanh thu của VinTech năm 2023 là ba score=0.532
+   7. [q415] Suy ra v? Nếu doanh thu VinTech tăng trưởng cùng t score=0.538
+   8. [q317] H?y ??c t?nh Nếu doanh thu VinTech tăng trưởng cùn score=0.543
+   9. [q101] Ph?n t?ch v? cho bi?t Nếu doanh thu VinTech tăng t score=0.544
+  10. [q325] ??i chi?u c?c ?o?n li?n quan ?? n?u h?y ??i chi?u  score=0.546
+
+🗂️  FAILURE CLUSTERS:
+  hallucination_risk          0 questions (0.0%)
+  off_topic_risk             33 questions (7.3%)
+  retrieval_rank_risk        69 questions (15.3%)
+  missing_info_risk          46 questions (10.2%)
+  multi_failure             124 questions (27.6%)
+  good                      178 questions (39.6%)
+
+📈 PERFORMANCE BY QUESTION TYPE:
+
+  [simple] n=150
+    faithfulness              0.7561
+    answer_relevancy          0.7323
+    context_precision         0.7685
+    context_recall            0.7904
+
+  [multi_context] n=150
+    faithfulness              0.7399
+    answer_relevancy          0.7304
+    context_precision         0.7862
+    context_recall            0.8001
+
+  [reasoning] n=150
+    faithfulness              0.7289
+    answer_relevancy          0.7354
+    context_precision         0.7781
+    context_recall            0.7972
+
+💡 RECOMMENDATIONS:
+  → Faithfulness thấp: Tighten system prompt, thêm NLI guardrail
+  → Answer Relevancy thấp: Cải thiện prompt instruction về relevance
+============================================================

@@ -1,0 +1,10 @@
+{
+  "faithfulness": 0.7416,
+  "answer_relevancy": 0.7327,
+  "context_precision": 0.7776,
+  "context_recall": 0.7959,
+  "_meta": {
+    "test_set_size": 450,
+    "mock_mode": true
+  }
+}

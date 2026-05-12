@@ -1,0 +1,31 @@
+question_id,question,winner_after_swap,run1_winner,run2_winner_normalized
+j001,Doanh thu VinTech năm 2023 là bao nhiêu?,A,tie,A
+j002,VinCloud có bao nhiêu gói dịch vụ?,B,B,tie
+j003,Thời gian phản hồi support P1 của VinTech là bao lâu?,A,A,A
+j004,VinTech có hỗ trợ ngôn ngữ lập trình nào?,A,tie,A
+j005,Chính sách backup dữ liệu của VinTech như thế nào?,A,tie,A
+j006,VinTech được thành lập năm nào?,B,B,B
+j007,Tỷ lệ nhân viên Engineering tại VinTech là bao nhiêu?,tie,A,B
+j008,Phí hoàn tiền sau 30 ngày của VinTech là bao nhiêu?,tie,A,B
+j009,VinTech có kế hoạch IPO không?,tie,A,B
+j010,VinAI Platform hỗ trợ những framework nào?,B,B,B
+j011,VinCloud SLA uptime được cam kết là bao nhiêu?,tie,A,B
+j012,Gói VinCloud Basic có bao nhiêu vCPU?,A,A,tie
+j013,VinERP hỗ trợ tích hợp kế toán phổ biến nào?,tie,B,A
+j014,API rate limit gói VinCloud Pro?,A,A,A
+j015,VinAI inference có hỗ trợ batch không?,tie,A,B
+j016,Dữ liệu VinCloud được mã hóa thế nào?,A,tie,A
+j017,VinTech có chương trình startup discount không?,tie,B,A
+j018,VinERP triển khai on-prem hay cloud?,A,tie,A
+j019,Thời gian phản hồi ticket P3?,tie,A,B
+j020,VinCloud có region ngoài VN không?,tie,A,B
+j021,VinAI có model proprietary không?,A,A,tie
+j022,Backup VinCloud lưu tối đa bao lâu?,B,tie,B
+j023,VinERP có mobile app không?,B,B,B
+j024,Giới hạn file upload VinDrive API?,A,tie,A
+j025,VinTech R&D chi bao nhiêu % doanh thu?,tie,A,B
+j026,VinCloud Enterprise có dedicated support không?,B,B,B
+j027,VinAI có export ONNX không?,B,B,tie
+j028,Chính sách GDPR-like của VinTech?,tie,A,B
+j029,VinERP có module nhân sự không?,A,tie,A
+j030,Latency target API VinCloud?,tie,A,B
